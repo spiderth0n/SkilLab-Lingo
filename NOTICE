@@ -1,0 +1,12 @@
+SkilLab-Lingo
+Copyright (c) 2026 spiderth0n and contributors. The code is licensed under the MIT License (see LICENSE).
+
+src/skillab_lingo/lexicon.json is not MIT. I built it with tools/build_lexicon.py from the translation tables of English
+Wiktionary (https://en.wiktionary.org), whose text is under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/), and checked some words against Wikidata (CC0). I selected and
+regrouped the words, and added some that Wiktionary did not have: those are listed in the tool as OWN and OWN_POLITE.
+The list as a whole is under CC BY-SA 4.0.
+
+Polyglot and Skimmer (MIT, same author) are used from SkilLab-SKILLS or SkilLab-Router at run time and are not copied
+here. The skill language-engine in SkilLab-SKILLS holds a copy of language_engine.py and lexicon.json, kept identical by
+a test in this repo.
