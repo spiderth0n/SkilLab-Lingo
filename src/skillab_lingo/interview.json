@@ -1,0 +1,563 @@
+{
+ "hi": {
+  "hello": "नमस्ते। मैं आपसे पूछना चाहता हूँ कि आप अपने काम के बारे में कैसे बात करते हैं और रोज़ क्या करते हैं, ताकि एक सहायक आपके तरीके से काम कर सके। इसमें लगभग बीस छोटे जवाब लगेंगे। आपकी बात इसी मशीन पर रहती है और सिर्फ़ एक छोटा सार रखा जाता है। आप कभी भी \"छोड़ें\" या \"बंद करें\" कह सकते हैं। क्या हम शुरू करें?",
+  "sorry": "माफ़ कीजिए, मैं समझ नहीं पाया। क्या हम शुरू करें? हाँ या नहीं।",
+  "unheard": "मुझे कुछ सुनाई नहीं दिया।",
+  "good": "बहुत अच्छा।",
+  "declined": "कोई बात नहीं। मैंने कुछ भी नहीं रखा है।",
+  "nothing": "कुछ भी नहीं रखा गया।",
+  "thanks": "धन्यवाद, मुझे बस इतना ही चाहिए था।",
+  "ready": "आपकी शुरुआती प्रोफ़ाइल तैयार है। आप उसे देख सकते हैं, उसमें कुछ भी बदल सकते हैं या उसे मिटवा सकते हैं।",
+  "finished": "हम पहले ही खत्म कर चुके हैं।",
+  "leads": [
+   "धन्यवाद।",
+   "ठीक है।",
+   "समझ गया।",
+   "अच्छा।"
+  ],
+  "yes": [
+   "हाँ",
+   "हां",
+   "जी",
+   "ठीक",
+   "शुरू",
+   "ज़रूर",
+   "जरूर"
+  ],
+  "no": [
+   "नहीं",
+   "ना",
+   "मत",
+   "बाद में"
+  ],
+  "skip": [
+   "छोड़ें",
+   "छोड़ो",
+   "छोड़िए",
+   "अगला",
+   "पता नहीं",
+   "मुझे नहीं पता",
+   "कुछ नहीं",
+   "नहीं"
+  ],
+  "stop": [
+   "बंद करें",
+   "बंद करो",
+   "बस",
+   "रुको",
+   "रुकिए",
+   "रुकें",
+   "खत्म"
+  ],
+  "unreal": [
+   "शायद",
+   "काश"
+  ],
+  "said": "आपने कहा था: \"{quote}\"।",
+  "tool": "आपने \"{tool}\" का ज़िक्र किया।",
+  "term": "आपने \"{term}\" कहा।",
+  "conflict": "आपने कहा था: \"{first}\", और यह भी: \"{second}\"। आप आम तौर पर कैसे काम करते हैं, इनमें से कौन सा ज़्यादा सही है?",
+  "follow": "क्या आप इस सवाल के लिए एक असली उदाहरण दे सकते हैं: {ask}",
+  "topics": {
+   "explain-problem": "जब कुछ गड़बड़ हो जाए और आपको किसी को समझाना हो, तो आप कैसे शुरू करते हैं?",
+   "hand-over": "जब आप किसी को कोई काम देते हैं, तो सबसे पहले उसे क्या बताते हैं?",
+   "naming": "जब कोई चीज़ बाद में फिर ढूँढनी हो, तो आप उसे क्या नाम देते हैं?",
+   "shorthand": "क्या आप ऐसे छोटे शब्द या कोड इस्तेमाल करते हैं जो नया व्यक्ति नहीं समझेगा? उनका मतलब क्या है?",
+   "own-notes": "जब आप सिर्फ़ अपने लिए कुछ लिखते हैं, तो उसमें क्या लिखते हैं और क्या छोड़ देते हैं?",
+   "marking-up": "पढ़ते समय अगर आप निशान लगाते हैं, तो कौन से निशान लगाते हैं और उनका मतलब क्या है?",
+   "reporting-done": "काम पूरा होने पर आप लोगों को कैसे बताते हैं?",
+   "decision-order": "जब कोई फ़ैसला लेना हो, तो आप सबसे पहले क्या देखते हैं और उसके बाद क्या?",
+   "layout": "जब आप अपने लिए जानकारी लिखते हैं, तो उसे कैसे जमाते हैं?",
+   "doubt": "जब आपको किसी बात का पक्का पता न हो, तो आप यह कैसे कहते हैं?",
+   "upset-plan": "जब कोई योजना बिगड़ जाए, तो आप पहले कुछ मिनटों में क्या करते हैं?",
+   "ordinary-day": "मुझे अपने एक आम कामकाजी दिन के बारे में बताइए। पहले क्या करते हैं और उसके बाद क्या?",
+   "what-they-use": "अपना काम करने के लिए आप क्या इस्तेमाल करते हैं? काग़ज़, स्क्रीन या कोई व्यक्ति, सब चलेगा।",
+   "records": "अगर आप हिसाब या रिकॉर्ड रखते हैं, तो वे कहाँ रहते हैं और कैसे दिखते हैं?",
+   "same-every-time": "क्या कोई ऐसा काम है जो आप हर बार एक ही तरीके से करते हैं? उसके कदम क्या हैं?",
+   "judgement-call": "ऐसे किसी फ़ैसले के बारे में बताइए जो आपको खुद लेना पड़ता है। आप कैसे तय करते हैं?",
+   "checking": "काम आगे देने से पहले आप कैसे पक्का करते हैं कि वह सही है?",
+   "looks-wrong": "जब कोई संख्या या बात गलत लगे, तो आप क्या करते हैं?",
+   "written-for-others": "अपने काम में आप दूसरों के लिए क्या लिखते हैं, अगर कुछ लिखते हैं?",
+   "many-jobs": "जब कई काम एक साथ चल रहे हों, तो आप उन्हें आपस में मिलने से कैसे रोकते हैं?",
+   "asking-for-things": "जब आपको किसी और से कुछ चाहिए, तो आप कैसे माँगते हैं?",
+   "term-meaning": "आपके काम में किस शब्द का खास मतलब है जिसे बाहर के लोग गलत समझते हैं?",
+   "helper-must-know": "अगर कोई सहायक आपके काम का एक हिस्सा करे, तो उसे क्या सही करना ही होगा?",
+   "helper-check": "अगर कोई सहायक आपके लिए काम पूरा करे, तो आप उसे कैसे जाँचेंगे?",
+   "order-of-work": "अगर आपको एक दोपहर में अपना काम सिखाना हो, तो किस क्रम में सिखाएँगे?",
+   "good-reply": "जब कोई आपके सवाल का अच्छा जवाब देता है, तो वह जवाब कैसा दिखता है?",
+   "never-do": "आपसे पूछे बिना सहायक को आपके काम में क्या कभी नहीं करना चाहिए?",
+   "missed": "आपके काम के तरीके में ऐसा क्या ज़रूरी है जो मैंने नहीं पूछा?"
+  },
+  "they": [
+   "वे लोग",
+   "उसका",
+   "उसकी",
+   "उनका",
+   "उनकी"
+  ]
+ },
+ "hi-Latn": {
+  "hello": "Namaste. Main aapse poochna chahta hoon ki aap apne kaam ke baare mein kaise baat karte hain aur roz kya karte hain, taaki ek assistant aapke tareeke se kaam kar sake. Ismein lagbhag bees chhote jawab lagenge. Aapki baat isi machine par rehti hai aur sirf ek chhota summary rakha jata hai. Aap kabhi bhi \"skip\" ya \"stop\" keh sakte hain. Kya hum shuru karein?",
+  "sorry": "Maaf kijiye, main samajh nahi paya. Kya hum shuru karein? Haan ya nahi.",
+  "unheard": "Mujhe kuch sunai nahi diya.",
+  "good": "Bahut achha.",
+  "declined": "Koi baat nahi. Maine kuch bhi nahi rakha hai.",
+  "nothing": "Kuch bhi nahi rakha gaya.",
+  "thanks": "Dhanyavaad, mujhe bas itna hi chahiye tha.",
+  "ready": "Aapki shuruaati profile taiyaar hai. Aap use dekh sakte hain, usmein kuch bhi badal sakte hain ya use delete karwa sakte hain.",
+  "finished": "Hum pehle hi khatam kar chuke hain.",
+  "leads": [
+   "Dhanyavaad.",
+   "Theek hai.",
+   "Samajh gaya.",
+   "Achha."
+  ],
+  "yes": [
+   "haan",
+   "han",
+   "ji",
+   "theek",
+   "thik",
+   "shuru",
+   "zaroor"
+  ],
+  "no": [
+   "nahi",
+   "nahin",
+   "mat",
+   "baad mein"
+  ],
+  "skip": [
+   "skip",
+   "chhodo",
+   "chodo",
+   "agla",
+   "pata nahi",
+   "mujhe nahi pata",
+   "kuch nahi",
+   "nahi"
+  ],
+  "stop": [
+   "stop",
+   "band karo",
+   "bas",
+   "ruko",
+   "rukiye",
+   "khatam"
+  ],
+  "unreal": [
+   "shayad",
+   "kaash",
+   "kash"
+  ],
+  "said": "Aapne kaha tha: \"{quote}\".",
+  "tool": "Aapne \"{tool}\" ka zikr kiya.",
+  "term": "Aapne \"{term}\" kaha.",
+  "conflict": "Aapne kaha tha: \"{first}\", aur yeh bhi: \"{second}\". Aap aam taur par kaise kaam karte hain, inmein se kaun sa zyada sahi hai?",
+  "follow": "Kya aap is sawaal ke liye ek asli example de sakte hain: {ask}",
+  "topics": {
+   "explain-problem": "Jab kuch gadbad ho jaye aur aapko kisi ko samjhana ho, to aap kaise shuru karte hain?",
+   "hand-over": "Jab aap kisi ko koi kaam dete hain, to sabse pehle use kya batate hain?",
+   "naming": "Jab koi cheez baad mein phir dhoondhni ho, to aap use kya naam dete hain?",
+   "shorthand": "Kya aap aise chhote shabd ya code use karte hain jo naya insaan nahi samjhega? Unka matlab kya hai?",
+   "own-notes": "Jab aap sirf apne liye kuch likhte hain, to usmein kya likhte hain aur kya chhod dete hain?",
+   "marking-up": "Padhte samay agar aap nishaan lagate hain, to kaun se nishaan lagate hain aur unka matlab kya hai?",
+   "reporting-done": "Kaam poora hone par aap logon ko kaise batate hain?",
+   "decision-order": "Jab koi faisla lena ho, to aap sabse pehle kya dekhte hain aur uske baad kya?",
+   "layout": "Jab aap apne liye jaankari likhte hain, to use kaise jamate hain?",
+   "doubt": "Jab aapko kisi baat ka pakka pata na ho, to aap yeh kaise kehte hain?",
+   "upset-plan": "Jab koi plan bigad jaye, to aap pehle kuch minute mein kya karte hain?",
+   "ordinary-day": "Mujhe apne ek aam kaam ke din ke baare mein bataiye. Pehle kya karte hain aur uske baad kya?",
+   "what-they-use": "Apna kaam karne ke liye aap kya use karte hain? Kaagaz, screen ya koi insaan, sab chalega.",
+   "records": "Agar aap hisaab ya record rakhte hain, to woh kahan rehte hain aur kaise dikhte hain?",
+   "same-every-time": "Kya koi aisa kaam hai jo aap har baar ek hi tareeke se karte hain? Uske kadam kya hain?",
+   "judgement-call": "Aise kisi faisle ke baare mein bataiye jo aapko khud lena padta hai. Aap kaise tay karte hain?",
+   "checking": "Kaam aage dene se pehle aap kaise pakka karte hain ki woh sahi hai?",
+   "looks-wrong": "Jab koi number ya baat galat lage, to aap kya karte hain?",
+   "written-for-others": "Apne kaam mein aap doosron ke liye kya likhte hain, agar kuch likhte hain?",
+   "many-jobs": "Jab kai kaam ek saath chal rahe hon, to aap unhe aapas mein milne se kaise rokte hain?",
+   "asking-for-things": "Jab aapko kisi aur se kuch chahiye, to aap kaise maangte hain?",
+   "term-meaning": "Aapke kaam mein kis shabd ka khaas matlab hai jise bahar ke log galat samajhte hain?",
+   "helper-must-know": "Agar koi helper aapke kaam ka ek hissa kare, to use kya sahi karna hi hoga?",
+   "helper-check": "Agar koi helper aapke liye kaam poora kare, to aap use kaise check karenge?",
+   "order-of-work": "Agar aapko ek dopahar mein apna kaam sikhana ho, to kis order mein sikhayenge?",
+   "good-reply": "Jab koi aapke sawaal ka achha jawab deta hai, to woh jawab kaisa dikhta hai?",
+   "never-do": "Aapse pooche bina helper ko aapke kaam mein kya kabhi nahi karna chahiye?",
+   "missed": "Aapke kaam ke tareeke mein aisa kya zaroori hai jo maine nahi poocha?"
+  },
+  "they": [
+   "uska",
+   "uski",
+   "unka",
+   "unki"
+  ]
+ },
+ "es": {
+  "hello": "Hola. Me gustaría preguntarle cómo habla de su trabajo y qué hace cada día, para que un asistente pueda trabajar a su manera. Son unas veinte respuestas cortas. Lo que diga se queda en esta máquina y solo se guarda un resumen breve. Puede decir \"saltar\" o \"parar\" en cualquier momento. ¿Le parece bien empezar?",
+  "sorry": "Perdone, no le he entendido. ¿Le parece bien empezar? Sí o no.",
+  "unheard": "No he oído nada.",
+  "good": "Muy bien.",
+  "declined": "No pasa nada. No he guardado nada.",
+  "nothing": "No se guardó nada.",
+  "thanks": "Gracias, es todo lo que necesito.",
+  "ready": "Su perfil inicial está listo. Puede verlo, cambiar lo que quiera o pedir que se borre.",
+  "finished": "Ya hemos terminado.",
+  "leads": [
+   "Gracias.",
+   "De acuerdo.",
+   "Entiendo.",
+   "Muy bien."
+  ],
+  "yes": [
+   "sí",
+   "si",
+   "claro",
+   "vale",
+   "adelante",
+   "de acuerdo",
+   "por supuesto",
+   "empecemos"
+  ],
+  "no": [
+   "no",
+   "nunca",
+   "después",
+   "luego"
+  ],
+  "skip": [
+   "saltar",
+   "siguiente",
+   "paso",
+   "no sé",
+   "no lo sé",
+   "nada",
+   "no",
+   "ninguno"
+  ],
+  "stop": [
+   "parar",
+   "pare",
+   "basta",
+   "terminar",
+   "para",
+   "ya está"
+  ],
+  "unreal": [
+   "quizás",
+   "quizá",
+   "tal vez",
+   "ojalá",
+   "quisiera"
+  ],
+  "said": "Usted dijo: \"{quote}\".",
+  "tool": "Usted mencionó \"{tool}\".",
+  "term": "Usted dijo \"{term}\".",
+  "conflict": "Usted dijo: \"{first}\", y también: \"{second}\". ¿Cuál se parece más a su forma normal de trabajar?",
+  "follow": "¿Podría darme un ejemplo real sobre esta pregunta? {ask}",
+  "topics": {
+   "explain-problem": "Cuando algo sale mal y tiene que explicárselo a alguien, ¿cómo empieza?",
+   "hand-over": "Cuando le pide a alguien que haga un trabajo, ¿qué le dice primero?",
+   "naming": "Cuando quiere volver a encontrar algo más tarde, ¿qué nombre o etiqueta le pone?",
+   "shorthand": "¿Usa palabras cortas, códigos o apodos que una persona nueva no entendería? ¿Qué significan?",
+   "own-notes": "Si escribe algo solo para usted, ¿qué pone y qué deja fuera?",
+   "marking-up": "Si marca cosas mientras lee, ¿qué marcas hace y qué significan?",
+   "reporting-done": "Cuando termina un trabajo, ¿cómo se lo dice a la gente?",
+   "decision-order": "Cuando tiene que tomar una decisión, ¿qué mira primero y qué viene después?",
+   "layout": "Cuando apunta información para usted, ¿cómo la ordena?",
+   "doubt": "Cuando no está seguro de algo, ¿cómo lo dice?",
+   "upset-plan": "Cuando un plan se cae, ¿qué hace en los primeros minutos?",
+   "ordinary-day": "Cuénteme un día normal de trabajo. ¿Qué hace primero y qué viene después?",
+   "what-they-use": "¿Qué usa para hacer su trabajo? Papel, una pantalla o una persona, todo cuenta.",
+   "records": "Si lleva registros, ¿dónde están y qué aspecto tienen?",
+   "same-every-time": "¿Hay algún trabajo que haga igual cada vez? ¿Cuáles son los pasos?",
+   "judgement-call": "Hábleme de una decisión que tiene que tomar usted, sin que nadie le dé la respuesta. ¿Cómo decide?",
+   "checking": "¿Cómo se asegura de que un trabajo está bien antes de entregarlo?",
+   "looks-wrong": "¿Qué hace cuando un número o un detalle parece estar mal?",
+   "written-for-others": "¿Qué escribe para otras personas en su trabajo, si escribe algo?",
+   "many-jobs": "Cuando hay varios trabajos a la vez, ¿cómo evita que se mezclen?",
+   "asking-for-things": "Cuando necesita algo de otra persona, ¿cómo se lo pide?",
+   "term-meaning": "¿Qué palabra de su trabajo tiene un significado especial que la gente de fuera entiende mal?",
+   "helper-must-know": "Si un ayudante hiciera parte de su trabajo, ¿qué tendría que hacer bien?",
+   "helper-check": "Si un ayudante terminara un trabajo por usted, ¿cómo lo revisaría?",
+   "order-of-work": "Si tuviera que enseñar su trabajo en una tarde, ¿en qué orden lo enseñaría?",
+   "good-reply": "Cuando alguien responde bien a una pregunta suya, ¿cómo es esa respuesta?",
+   "never-do": "¿Qué no debería hacer nunca un ayudante en su trabajo sin preguntarle?",
+   "missed": "¿Qué es importante en su forma de trabajar y no le he preguntado?"
+  },
+  "they": [
+   "él",
+   "ella",
+   "ellos",
+   "ellas"
+  ]
+ },
+ "ta": {
+  "hello": "வணக்கம். உங்கள் வேலையைப் பற்றி நீங்கள் எப்படிப் பேசுகிறீர்கள், தினமும் என்ன செய்கிறீர்கள் என்று கேட்க விரும்புகிறேன். அப்போது ஒரு உதவியாளர் உங்கள் முறையில் வேலை செய்ய முடியும். சுமார் இருபது சிறிய பதில்கள் போதும். நீங்கள் சொல்வது இந்தக் கணினியிலேயே இருக்கும், ஒரு சிறிய சுருக்கம் மட்டுமே சேமிக்கப்படும். எப்போது வேண்டுமானாலும் \"தவிர்\" அல்லது \"நிறுத்து\" என்று சொல்லலாம். தொடங்கலாமா?",
+  "sorry": "மன்னிக்கவும், எனக்குப் புரியவில்லை. தொடங்கலாமா? ஆம் அல்லது இல்லை.",
+  "unheard": "எனக்கு எதுவும் கேட்கவில்லை.",
+  "good": "நல்லது.",
+  "declined": "பரவாயில்லை. நான் எதையும் சேமிக்கவில்லை.",
+  "nothing": "எதுவும் சேமிக்கப்படவில்லை.",
+  "thanks": "நன்றி, எனக்கு இவ்வளவுதான் தேவை.",
+  "ready": "உங்கள் தொடக்கச் சுயவிவரம் தயாராக உள்ளது. நீங்கள் அதைப் பார்க்கலாம், மாற்றலாம் அல்லது நீக்கச் சொல்லலாம்.",
+  "finished": "நாம் ஏற்கனவே முடித்துவிட்டோம்.",
+  "leads": [
+   "நன்றி.",
+   "சரி.",
+   "புரிகிறது.",
+   "நல்லது."
+  ],
+  "yes": [
+   "ஆம்",
+   "ஆமாம்",
+   "சரி",
+   "தொடங்கலாம்"
+  ],
+  "no": [
+   "இல்லை",
+   "வேண்டாம்",
+   "பிறகு"
+  ],
+  "skip": [
+   "தவிர்",
+   "அடுத்தது",
+   "தெரியவில்லை",
+   "எனக்குத் தெரியாது",
+   "ஒன்றுமில்லை",
+   "இல்லை"
+  ],
+  "stop": [
+   "நிறுத்து",
+   "நிறுத்துங்கள்",
+   "போதும்",
+   "முடி"
+  ],
+  "unreal": [
+   "ஒருவேளை"
+  ],
+  "said": "நீங்கள் சொன்னது: \"{quote}\".",
+  "tool": "நீங்கள் \"{tool}\" பற்றிச் சொன்னீர்கள்.",
+  "term": "நீங்கள் \"{term}\" என்று சொன்னீர்கள்.",
+  "conflict": "நீங்கள் சொன்னது: \"{first}\", மேலும்: \"{second}\". நீங்கள் வழக்கமாக வேலை செய்யும் முறைக்கு எது நெருக்கமானது?",
+  "follow": "இந்தக் கேள்விக்கு ஒரு உண்மையான உதாரணம் சொல்ல முடியுமா: {ask}",
+  "topics": {
+   "explain-problem": "ஏதாவது தவறாகி அதை ஒருவருக்கு விளக்க வேண்டியிருந்தால், எப்படித் தொடங்குவீர்கள்?",
+   "hand-over": "ஒருவரிடம் ஒரு வேலையைச் செய்யச் சொல்லும்போது, முதலில் என்ன சொல்வீர்கள்?",
+   "naming": "ஒன்றைப் பின்னர் மீண்டும் கண்டுபிடிக்க வேண்டுமென்றால், அதற்கு எப்படிப் பெயரிடுவீர்கள்?",
+   "shorthand": "புதியவருக்குப் புரியாத சிறிய சொற்கள் அல்லது குறியீடுகளைப் பயன்படுத்துகிறீர்களா? அவற்றின் பொருள் என்ன?",
+   "own-notes": "உங்களுக்காக மட்டும் எழுதும்போது, எதை எழுதுவீர்கள், எதை விட்டுவிடுவீர்கள்?",
+   "marking-up": "படிக்கும்போது குறியிடுவீர்கள் என்றால், என்ன குறிகள் போடுவீர்கள், அவற்றின் பொருள் என்ன?",
+   "reporting-done": "ஒரு வேலை முடிந்ததும் மற்றவர்களுக்கு எப்படிச் சொல்வீர்கள்?",
+   "decision-order": "ஒரு முடிவு எடுக்கும்போது, முதலில் எதைப் பார்ப்பீர்கள், அதன் பிறகு என்ன?",
+   "layout": "உங்களுக்காகத் தகவலை எழுதும்போது, அதை எப்படி ஒழுங்குபடுத்துவீர்கள்?",
+   "doubt": "ஒன்றைப் பற்றி உறுதியாகத் தெரியாதபோது, அதை எப்படிச் சொல்வீர்கள்?",
+   "upset-plan": "ஒரு திட்டம் குலைந்தால், முதல் சில நிமிடங்களில் என்ன செய்வீர்கள்?",
+   "ordinary-day": "உங்கள் வழக்கமான வேலை நாளைப் பற்றிச் சொல்லுங்கள். முதலில் என்ன, அடுத்து என்ன செய்வீர்கள்?",
+   "what-they-use": "உங்கள் வேலையைச் செய்ய எதைப் பயன்படுத்துகிறீர்கள்? காகிதம், திரை அல்லது ஒரு நபர், எதுவும் சரி.",
+   "records": "நீங்கள் பதிவேடுகள் வைத்திருந்தால், அவை எங்கே இருக்கின்றன, எப்படி இருக்கும்?",
+   "same-every-time": "ஒவ்வொரு முறையும் ஒரே மாதிரி செய்யும் வேலை உண்டா? அதன் படிகள் என்ன?",
+   "judgement-call": "நீங்களே எடுக்க வேண்டிய ஒரு முடிவைப் பற்றிச் சொல்லுங்கள். எப்படி முடிவு செய்வீர்கள்?",
+   "checking": "ஒரு வேலையைக் கொடுப்பதற்கு முன் அது சரி என்று எப்படி உறுதி செய்வீர்கள்?",
+   "looks-wrong": "ஒரு எண் அல்லது விவரம் தவறாகத் தெரிந்தால் என்ன செய்வீர்கள்?",
+   "written-for-others": "உங்கள் வேலையில் மற்றவர்களுக்காக என்ன எழுதுவீர்கள், ஏதாவது எழுதினால்?",
+   "many-jobs": "ஒரே நேரத்தில் பல வேலைகள் இருக்கும்போது, அவை கலந்துவிடாமல் எப்படிப் பார்த்துக்கொள்வீர்கள்?",
+   "asking-for-things": "வேறொருவரிடமிருந்து உங்களுக்கு ஏதாவது தேவைப்பட்டால், எப்படிக் கேட்பீர்கள்?",
+   "term-meaning": "உங்கள் வேலையில் வெளியாட்கள் தவறாகப் புரிந்துகொள்ளும் சிறப்புப் பொருள் கொண்ட சொல் எது?",
+   "helper-must-know": "ஒரு உதவியாளர் உங்கள் வேலையின் ஒரு பகுதியைச் செய்தால், அவர் எதைச் சரியாகச் செய்ய வேண்டும்?",
+   "helper-check": "ஒரு உதவியாளர் உங்களுக்காக ஒரு வேலையை முடித்தால், அதை எப்படிச் சரிபார்ப்பீர்கள்?",
+   "order-of-work": "உங்கள் வேலையை ஒரு மதிய நேரத்தில் கற்றுக்கொடுக்க வேண்டுமென்றால், எந்த வரிசையில் கற்றுக்கொடுப்பீர்கள்?",
+   "good-reply": "உங்கள் கேள்விக்கு ஒருவர் நன்றாகப் பதில் சொன்னால், அந்தப் பதில் எப்படி இருக்கும்?",
+   "never-do": "உங்களைக் கேட்காமல் உதவியாளர் உங்கள் வேலையில் எதை ஒருபோதும் செய்யக்கூடாது?",
+   "missed": "உங்கள் வேலை முறையில் முக்கியமானது, நான் கேட்காதது என்ன?"
+  },
+  "they": [
+   "அவர்",
+   "அவன்",
+   "அவள்",
+   "அவர்கள்"
+  ]
+ },
+ "bn": {
+  "hello": "নমস্কার। আপনি আপনার কাজ নিয়ে কীভাবে কথা বলেন আর রোজ কী করেন, তা জানতে চাই, যাতে একজন সহকারী আপনার মতো করে কাজ করতে পারে। প্রায় কুড়িটি ছোট উত্তর লাগবে। আপনার কথা এই মেশিনেই থাকে, শুধু একটি ছোট সারাংশ রাখা হয়। আপনি যেকোনো সময় \"বাদ দিন\" বা \"থামুন\" বলতে পারেন। আমরা কি শুরু করব?",
+  "sorry": "দুঃখিত, আমি বুঝতে পারিনি। আমরা কি শুরু করব? হ্যাঁ বা না।",
+  "unheard": "আমি কিছু শুনতে পাইনি।",
+  "good": "খুব ভালো।",
+  "declined": "ঠিক আছে। আমি কিছুই রাখিনি।",
+  "nothing": "কিছুই রাখা হয়নি।",
+  "thanks": "ধন্যবাদ, আমার এটুকুই দরকার ছিল।",
+  "ready": "আপনার প্রাথমিক প্রোফাইল তৈরি। আপনি তা দেখতে পারেন, বদলাতে পারেন বা মুছে ফেলতে বলতে পারেন।",
+  "finished": "আমরা আগেই শেষ করেছি।",
+  "leads": [
+   "ধন্যবাদ।",
+   "ঠিক আছে।",
+   "বুঝেছি।",
+   "আচ্ছা।"
+  ],
+  "yes": [
+   "হ্যাঁ",
+   "হ্যা",
+   "জি",
+   "ঠিক আছে",
+   "শুরু",
+   "অবশ্যই"
+  ],
+  "no": [
+   "না",
+   "নয়",
+   "পরে"
+  ],
+  "skip": [
+   "বাদ দিন",
+   "বাদ",
+   "পরেরটা",
+   "জানি না",
+   "আমি জানি না",
+   "কিছু না",
+   "না"
+  ],
+  "stop": [
+   "থামুন",
+   "থামো",
+   "বন্ধ করুন",
+   "শেষ",
+   "যথেষ্ট"
+  ],
+  "unreal": [
+   "হয়তো",
+   "সম্ভবত"
+  ],
+  "said": "আপনি বলেছিলেন: \"{quote}\"।",
+  "tool": "আপনি \"{tool}\" এর কথা বলেছেন।",
+  "term": "আপনি \"{term}\" বলেছেন।",
+  "conflict": "আপনি বলেছিলেন: \"{first}\", আবার এটাও: \"{second}\"। আপনি সাধারণত যেভাবে কাজ করেন, তার সঙ্গে কোনটা বেশি মেলে?",
+  "follow": "এই প্রশ্নের জন্য একটি সত্যিকারের উদাহরণ দিতে পারেন? {ask}",
+  "topics": {
+   "explain-problem": "কিছু ভুল হলে আর কাউকে তা বোঝাতে হলে, আপনি কীভাবে শুরু করেন?",
+   "hand-over": "কাউকে কোনো কাজ করতে বললে, প্রথমে তাকে কী বলেন?",
+   "naming": "কোনো জিনিস পরে আবার খুঁজে পেতে হলে, আপনি তার কী নাম দেন?",
+   "shorthand": "আপনি কি এমন ছোট শব্দ বা কোড ব্যবহার করেন যা নতুন কেউ বুঝবে না? সেগুলোর মানে কী?",
+   "own-notes": "শুধু নিজের জন্য কিছু লিখলে, কী লেখেন আর কী বাদ দেন?",
+   "marking-up": "পড়ার সময় দাগ দিলে, কী দাগ দেন আর সেগুলোর মানে কী?",
+   "reporting-done": "কোনো কাজ শেষ হলে আপনি লোকজনকে কীভাবে জানান?",
+   "decision-order": "কোনো সিদ্ধান্ত নিতে হলে, প্রথমে কী দেখেন আর তারপর কী?",
+   "layout": "নিজের জন্য তথ্য লিখলে, আপনি তা কীভাবে সাজান?",
+   "doubt": "কোনো বিষয়ে নিশ্চিত না হলে, আপনি তা কীভাবে বলেন?",
+   "upset-plan": "কোনো পরিকল্পনা ভেস্তে গেলে, প্রথম কয়েক মিনিটে আপনি কী করেন?",
+   "ordinary-day": "আপনার একটি সাধারণ কাজের দিনের কথা বলুন। প্রথমে কী করেন, তারপর কী?",
+   "what-they-use": "কাজ করতে আপনি কী ব্যবহার করেন? কাগজ, স্ক্রিন বা কোনো মানুষ, সবই চলবে।",
+   "records": "আপনি হিসাব বা রেকর্ড রাখলে, সেগুলো কোথায় থাকে আর দেখতে কেমন?",
+   "same-every-time": "এমন কোনো কাজ আছে যা আপনি প্রতিবার একইভাবে করেন? তার ধাপগুলো কী?",
+   "judgement-call": "এমন একটি সিদ্ধান্তের কথা বলুন যা আপনাকে নিজেই নিতে হয়। আপনি কীভাবে ঠিক করেন?",
+   "checking": "কোনো কাজ দেওয়ার আগে তা ঠিক আছে কি না, কীভাবে নিশ্চিত হন?",
+   "looks-wrong": "কোনো সংখ্যা বা তথ্য ভুল মনে হলে আপনি কী করেন?",
+   "written-for-others": "কাজের জন্য আপনি অন্যদের কী লেখেন, যদি কিছু লেখেন?",
+   "many-jobs": "একসঙ্গে অনেক কাজ চললে, সেগুলো মিশে যাওয়া কীভাবে আটকান?",
+   "asking-for-things": "অন্য কারও কাছ থেকে কিছু দরকার হলে, আপনি কীভাবে চান?",
+   "term-meaning": "আপনার কাজে কোন শব্দের বিশেষ মানে আছে যা বাইরের লোক ভুল বোঝে?",
+   "helper-must-know": "কোনো সহকারী আপনার কাজের একটি অংশ করলে, তাকে কী ঠিকভাবে করতেই হবে?",
+   "helper-check": "কোনো সহকারী আপনার হয়ে একটি কাজ শেষ করলে, আপনি তা কীভাবে যাচাই করবেন?",
+   "order-of-work": "এক বিকেলে আপনার কাজ শেখাতে হলে, কোন ক্রমে শেখাবেন?",
+   "good-reply": "কেউ আপনার প্রশ্নের ভালো উত্তর দিলে, সেই উত্তর দেখতে কেমন হয়?",
+   "never-do": "আপনাকে জিজ্ঞেস না করে সহকারীর আপনার কাজে কী কখনো করা উচিত নয়?",
+   "missed": "আপনার কাজের ধরনে কী জরুরি, যা আমি জিজ্ঞেস করিনি?"
+  },
+  "they": [
+   "সে",
+   "তিনি",
+   "তারা",
+   "ওরা"
+  ]
+ },
+ "ar": {
+  "hello": "مرحبا. أود أن أسألك كيف تتحدث عن عملك وماذا تفعل كل يوم، حتى يستطيع المساعد أن يعمل بطريقتك. يحتاج هذا إلى نحو عشرين إجابة قصيرة. ما تقوله يبقى على هذا الجهاز، ولا يحفظ إلا ملخص قصير. يمكنك أن تقول \"تخطي\" أو \"توقف\" في أي وقت. هل نبدأ؟",
+  "sorry": "عذرا، لم أفهم. هل نبدأ؟ نعم أو لا.",
+  "unheard": "لم أسمع شيئا.",
+  "good": "حسنا.",
+  "declined": "لا بأس. لم أحتفظ بأي شيء.",
+  "nothing": "لم يحفظ أي شيء.",
+  "thanks": "شكرا، هذا كل ما أحتاجه.",
+  "ready": "ملفك الأولي جاهز. يمكنك أن تراه أو تغير أي شيء فيه أو تطلب حذفه.",
+  "finished": "لقد انتهينا بالفعل.",
+  "leads": [
+   "شكرا.",
+   "حسنا.",
+   "فهمت.",
+   "جيد."
+  ],
+  "yes": [
+   "نعم",
+   "أجل",
+   "حسنا",
+   "تمام",
+   "طبعا",
+   "موافق",
+   "أكيد"
+  ],
+  "no": [
+   "لا",
+   "ليس",
+   "لاحقا"
+  ],
+  "skip": [
+   "تخطي",
+   "تخطى",
+   "التالي",
+   "لا أعرف",
+   "لا أدري",
+   "لا شيء",
+   "لا"
+  ],
+  "stop": [
+   "توقف",
+   "قف",
+   "يكفي",
+   "كفى",
+   "انتهيت"
+  ],
+  "unreal": [
+   "ربما",
+   "ليت",
+   "لعل"
+  ],
+  "said": "قلت: \"{quote}\".",
+  "tool": "ذكرت \"{tool}\".",
+  "term": "قلت \"{term}\".",
+  "conflict": "قلت: \"{first}\"، وقلت أيضا: \"{second}\". أيهما أقرب إلى طريقتك المعتادة في العمل؟",
+  "follow": "هل يمكنك أن تعطيني مثالا حقيقيا عن هذا السؤال: {ask}",
+  "topics": {
+   "explain-problem": "عندما يحدث خطأ وعليك أن تشرحه لشخص ما، كيف تبدأ؟",
+   "hand-over": "عندما تطلب من شخص أن يقوم بعمل لك، ماذا تقول له أولا؟",
+   "naming": "عندما تريد أن تجد شيئا مرة أخرى لاحقا، كيف تسميه؟",
+   "shorthand": "هل تستخدم كلمات قصيرة أو رموزا لا يفهمها شخص جديد؟ ماذا تعني؟",
+   "own-notes": "إذا كتبت شيئا لنفسك فقط، ماذا تكتب وماذا تترك؟",
+   "marking-up": "إذا كنت تضع علامات أثناء القراءة، فما هي وماذا تعني؟",
+   "reporting-done": "عندما ينتهي عمل ما، كيف تخبر الناس؟",
+   "decision-order": "عندما يكون عليك أن تتخذ قرارا، إلى ماذا تنظر أولا وماذا بعد ذلك؟",
+   "layout": "عندما تكتب معلومات لنفسك، كيف ترتبها؟",
+   "doubt": "عندما لا تكون متأكدا من شيء، كيف تقول ذلك؟",
+   "upset-plan": "عندما تفشل خطة، ماذا تفعل في الدقائق الأولى؟",
+   "ordinary-day": "حدثني عن يوم عمل عادي. ماذا تفعل أولا وماذا يأتي بعده؟",
+   "what-they-use": "ماذا تستخدم لإنجاز عملك؟ ورقة أو شاشة أو شخص، كل ذلك يصلح.",
+   "records": "إذا كنت تحتفظ بسجلات، أين هي وكيف تبدو؟",
+   "same-every-time": "هل هناك عمل تقوم به بالطريقة نفسها كل مرة؟ ما هي الخطوات؟",
+   "judgement-call": "حدثني عن قرار عليك أن تتخذه بنفسك. كيف تقرر؟",
+   "checking": "كيف تتأكد من أن العمل صحيح قبل أن تسلمه؟",
+   "looks-wrong": "ماذا تفعل عندما يبدو رقم أو تفصيل خاطئا؟",
+   "written-for-others": "ماذا تكتب للآخرين في عملك، إن كنت تكتب شيئا؟",
+   "many-jobs": "عندما تكون هناك أعمال كثيرة في وقت واحد، كيف تمنعها من الاختلاط؟",
+   "asking-for-things": "عندما تحتاج شيئا من شخص آخر، كيف تطلبه؟",
+   "term-meaning": "أي كلمة في عملك لها معنى خاص يفهمه الغرباء خطأ؟",
+   "helper-must-know": "لو قام مساعد بجزء من عملك، ما الذي يجب أن يفعله بشكل صحيح؟",
+   "helper-check": "لو أنهى مساعد عملا لك، كيف ستراجعه؟",
+   "order-of-work": "لو كان عليك أن تعلم عملك في ظهيرة واحدة، بأي ترتيب ستعلمه؟",
+   "good-reply": "عندما يجيب شخص عن سؤالك جيدا، كيف تبدو الإجابة؟",
+   "never-do": "ما الذي يجب ألا يفعله المساعد أبدا في عملك دون أن يسألك؟",
+   "missed": "ما المهم في طريقة عملك ولم أسألك عنه؟"
+  },
+  "they": [
+   "هو",
+   "هي",
+   "هم"
+  ]
+ }
+}

@@ -1,0 +1,322 @@
+#!/usr/bin/env python3
+"""Language Engine: understand and trim a request in the user's own language, without turning it into English.
+
+It detects the language (Polyglot's rules, plus Hindi in Latin letters), removes only greetings and polite words with
+Skimmer's own trimmer, and keeps every other word as the user wrote it. For the skill catalogue, which is written in
+English, it looks single words up in a word list built from Wiktionary (lexicon.json). Those lookup words only find a
+skill: they are never put into the request. Standard library only, offline, deterministic.
+
+    python language_engine.py understand "कृपया मुझे एक नए ग्राहक के लिए ईमेल लिखने में मदद करें। धन्यवाद!"
+    python language_engine.py detect "mera Python function check karo"
+"""
+from __future__ import annotations
+
+import argparse
+import importlib
+import importlib.util
+import inspect
+import json
+import os
+import re
+import sys
+import unicodedata
+from functools import lru_cache
+from pathlib import Path
+from typing import Any
+
+HINT = ("The Language Engine uses Polyglot's language detection and Skimmer's trimmer. Install SkilLab-Router, or set SKILLAB_SKILLS_PATH "
+        "to a checkout of https://github.com/spiderth0n/SkilLab-SKILLS (branch SkilLab-SKILLS-V1).")
+
+
+class PartsMissing(ImportError):
+    pass
+
+
+def _parts() -> tuple[Any, Any]:
+    """Polyglot and Skimmer from where they already live. There is no copy of either here.
+
+    The SkilLab-SKILLS checkout this file is in, an installed SkilLab-Router, then $SKILLAB_SKILLS_PATH or a checkout next to this one.
+    """
+    here = Path(__file__).resolve()
+    near = [Path(os.environ["SKILLAB_SKILLS_PATH"]).expanduser()] if os.environ.get("SKILLAB_SKILLS_PATH") else []
+    if len(here.parents) > 3:
+        near += [here.parents[3] / n for n in ("skills", "SKILLS", "SkilLab-SKILLS")]
+    inside = [here.parents[5]] if len(here.parents) > 5 and here.parent.name == "scripts" else []
+    for root in [*inside, None, *near]:
+        try:
+            if root is None:
+                found = [importlib.import_module("skillab_router." + n) for n in ("polyglot", "skimmer")]
+            else:
+                found = [_file(root / "skills" / rel) for rel in ("handy/productivity/polyglot/scripts/polyglot.py", "sentinel/meta/skimmer/scripts/skimmer.py")]
+        except (ImportError, OSError):
+            continue
+        if "pack" in inspect.signature(found[1].skim).parameters:      # an older Skimmer only knows English
+            return found[0], found[1]
+    raise PartsMissing(HINT)
+
+
+def _file(path: Path) -> Any:
+    if not path.is_file():
+        raise OSError(path)
+    spec = importlib.util.spec_from_file_location("skillab_part_" + path.stem, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+pg, skimmer = _parts()
+
+HINGLISH = "hi-Latn"
+# Languages that scored 100 in the Quality Gate. Any other language goes to Polyglot. Chinese has a word list too but did not
+# reach 100, so it only runs when the caller names it.
+SUPPORTED = ("en", "hi", HINGLISH, "es", "ta", "bn", "ar")
+EXTRA = {HINGLISH: ("Hinglish", "Latin", "Yeh prompt istemal kiya jayega:")}     # Polyglot's Hindi line in Latin letters
+SPACELESS = ("zh",)
+VERB_END = {"hi": ("ना",), HINGLISH: ("na",), "es": ("ar", "er", "ir"), "bn": ("ানো", "ান", "া")}
+AR_HEAD = re.compile("^(?:[وف]?(?:ال|لل|بال|كال)|[وفبلك](?=....)|[اأيتن](?=...$))")
+LATIN_RUN = re.compile(r"[A-Za-z0-9_][A-Za-z0-9_+#./-]*")
+SAME = {"customer": "client"}        # one native word, two catalogue words
+ON, OFF = ("1", "on", "true", "yes"), ("0", "off", "false", "no")
+NEXT = ["Run this request", "Change the trimmed request first", "Use Polyglot and work in English instead"]
+
+
+def config_path() -> Path:
+    env = os.environ.get("SKILLAB_LANGUAGE_ENGINE_CONFIG")
+    return Path(env).expanduser() if env else Path.home() / ".skillab" / "language-engine.json"
+
+
+def load_config() -> dict[str, Any]:
+    """Off by default. The config file first, then SKILLAB_LANGUAGE_ENGINE=on|off."""
+    cfg: dict[str, Any] = {"enabled": False, "language": "auto", "show_confirmation": True}
+    try:
+        data = json.loads(config_path().read_text(encoding="utf-8"))
+        if isinstance(data, dict):
+            cfg.update({k: v for k, v in data.items() if k in cfg})
+    except (OSError, ValueError):
+        pass
+    env = os.environ.get("SKILLAB_LANGUAGE_ENGINE", "").strip().lower()
+    if env in ON + OFF:
+        cfg["enabled"] = env in ON
+    return cfg
+
+
+def language_code(value: str | None) -> str | None:
+    """Polyglot's codes and names, plus hi-Latn or Hinglish."""
+    if (value or "").strip().lower() in ("hi-latn", "hinglish"):
+        return HINGLISH
+    return pg.language_code(value)
+
+
+def language_name(code: str) -> str:
+    return EXTRA[code][0] if code in EXTRA else pg.language_name(code)
+
+
+def confirmation(code: str, prompt: str) -> str:
+    return f"{EXTRA[code][2]} {prompt}" if code in EXTRA else pg.confirmation(code, prompt)
+
+
+@lru_cache(maxsize=1)
+def lexicon() -> dict[str, dict[str, Any]]:
+    here = Path(__file__).resolve().parent
+    return json.loads((here / "lexicon.json").read_text(encoding="utf-8"))["languages"]
+
+
+def _norm(word: str) -> str:
+    w = unicodedata.normalize("NFC", word).lower().replace("\u2019", "'")
+    if re.search("[\u0600-\u06ff]", w):
+        return re.sub("[إآ]", "أ", re.sub("[\u064b-\u0652\u0670\u0640]", "", w))
+    if re.search("[a-z]", w):       # función and funciones share a stem only without the accent
+        return "".join(c for c in unicodedata.normalize("NFD", w) if unicodedata.category(c) != "Mn")
+    return unicodedata.normalize("NFC", unicodedata.normalize("NFD", w).replace("\u093c", ""))       # ज़ and ज are typed for the same word
+
+
+def detect(text: str) -> dict[str, Any]:
+    found = pg.detect(text)
+    if found["script"] != "Latin":
+        return found
+    words = re.findall(r"[^\W\d_]+", pg._strip(text).lower())
+    marks = set(lexicon()[HINGLISH]["markers"])
+    hits = [w for w in words if w in marks]
+    own = [w for w in hits if w not in pg._DF]      # a word no other language on Polyglot's lists uses
+    if len(hits) >= 2 and own and len(hits) / len(words) >= 0.2:
+        return {"code": HINGLISH, "name": "Hinglish", "script": "Latin", "confidence": round(min(0.99, 0.5 + len(hits) / len(words)), 2), "method": "words"}
+    return found
+
+
+# ---------------------------------------------------------------------------------------------- one language's rules
+@lru_cache(maxsize=16)
+def _index(code: str) -> tuple[dict[str, list[str]], dict[str, list[str]]]:
+    """(whole word or phrase -> concepts, stem -> concepts)."""
+    whole: dict[str, list[str]] = {}
+    stems: dict[str, list[str]] = {}
+    for concept, words in lexicon().get(code, {}).get("concepts", {}).items():
+        for w in words:
+            n = _norm(w)
+            whole.setdefault(n, []).append(concept)
+            if " " in n or code in SPACELESS:
+                continue
+            for s in stem(n, code):
+                stems.setdefault(s, []).append(concept)
+    return whole, stems
+
+
+def stem(word: str, code: str) -> list[str]:
+    """What stays of a word when an ending is added, in each form it can take. Empty when too little is left to be sure."""
+    s = next((word[: -len(_norm(e))] for e in VERB_END.get(code, ()) if word.endswith(_norm(e))), word)
+    if code == "es" and s == word and len(word) >= 5:
+        s = word.rstrip("aeos") if len(word.rstrip("aeos")) >= 4 else word
+    out = [s]
+    if code == "ta":        # the vowel killer goes: வாடிக்கையாளர், வாடிக்கையாளருக்கு. And ம் turns into த்த: கூட்டம், கூட்டத்தின்
+        out = [s.removesuffix("\u0bcd")] + ([s[:-2] + "\u0ba4\u0bcd\u0ba4"] if s.endswith("\u0bae\u0bcd") else [])
+    if code == "bn" and s != word:      # Bengali verbs raise their first vowel: লেখা, লিখুন
+        out.append(re.sub("^([^\u09c7\u09cb]{1,2})([\u09c7\u09cb])", lambda m: m[1] + {"\u09c7": "\u09bf", "\u09cb": "\u09c1"}[m[2]], s))
+    return [x for x in dict.fromkeys(out) if len(x) >= 3]
+
+
+def concepts(phrase: str, code: str) -> list[str]:
+    """Catalogue words for one word of the user's (at most two), or none. A word form matches through its stem."""
+    whole, stems = _index(code)
+    n = _norm(phrase)
+    forms = [n]
+    if code == "ar":
+        cut = AR_HEAD.sub("", n)
+        forms += [cut, re.sub("(?:ات|ون|ين|ها|هم|ه|ي|ة|ا)$", "", cut)]
+    for f in forms:
+        if f in whole:
+            return list(dict.fromkeys(whole[f]))[:2]
+    if " " in n or code in SPACELESS:
+        return []
+    room = {"ta": 8, "ar": 2}.get(code, 4)
+    for f in forms:
+        for end in range(len(f), 2, -1):
+            if len(f) - end <= room and f[:end] in stems:
+                return list(dict.fromkeys(stems[f[:end]]))[:2]
+    return []
+
+
+@lru_cache(maxsize=16)
+def _vocab(code: str) -> tuple[frozenset[str], int]:
+    d = lexicon().get(code, {})
+    words = {w for ws in d.get("concepts", {}).values() for w in ws} | {w for g in ("polite", "function", "negation", "others") for w in d.get(g, ())}
+    return frozenset(words), max((len(w) for w in words), default=1)
+
+
+def _split(code: str) -> Any:
+    """For text without spaces: known words, longest first; what lies between them stays one piece. Nothing is lost."""
+    words, longest = _vocab(code)
+
+    def split(raw: str) -> list[str]:
+        out, buf, i = [], "", 0
+        while i < len(raw):
+            m = LATIN_RUN.match(raw, i)
+            hit = m.group(0) if m else next((raw[i:i + n] for n in range(min(longest, len(raw) - i), 0, -1) if raw[i:i + n] in words), "")
+            if not hit and unicodedata.category(raw[i])[0] not in "LNM":
+                hit = raw[i]
+            if hit:
+                out += [buf, hit] if buf else [hit]
+                buf, i = "", i + len(hit)
+            else:
+                buf += raw[i]
+                i += 1
+        return out + [buf] if buf else out
+
+    return split
+
+
+def pack(code: str | None) -> dict[str, Any] | None:
+    """The language's words for Skimmer: what is polite filler, what is no keyword and how to cut text without spaces."""
+    d = lexicon().get(code or "")
+    if not d:
+        return None
+    return {"filler": d["polite"], "stop": [*d["function"], *d["negation"], *(m for m in d.get("markers", ()) if not concepts(m, code))],
+            **({"split": _split(code)} if code in SPACELESS else {})}
+
+
+def stopwords(code: str) -> set[str]:
+    p = pack(code)
+    return {_norm(w) for w in p["stop"]} if p else set(pg._WORDS.get(code, ()))
+
+
+# ---------------------------------------------------------------------------------------------------- the pipeline
+def lookup(text: str, keywords: list[dict[str, Any]], code: str) -> list[dict[str, Any]]:
+    """Where each catalogue word comes from: [{"word", "start", "end", "find": [...]}]. Two and three word phrases first."""
+    out, i = [], 0
+    while i < len(keywords):
+        for n in (3, 2, 1):
+            run = keywords[i:i + n]
+            if len(run) < n or (n > 1 and code in SPACELESS):
+                continue
+            s, e = run[0]["start"], run[-1]["end"]
+            found = concepts(text[s:e], code) if len(text[s:e].split()) == n or n == 1 else []
+            # already in Latin letters (Python, email): the catalogue can read it as it is. In Spanish only names qualify.
+            if n == 1 and not found and LATIN_RUN.fullmatch(text[s:e]) and (code != "es" or (s and re.search("[A-Z0-9_#]", text[s:e]))):
+                found = [text[s:e]]
+            if found:
+                out.append({"word": text[s:e], "start": s, "end": e, "find": found})
+                break
+        i += n if found else 1
+    return out
+
+
+def understand(text: str, language: str | None = None, profile: Any = None, personal: list[str] | None = None,
+               drop_repeats: bool = True) -> dict[str, Any]:
+    """Understand and trim one request in its own language.
+
+    "trimmed" is the request without greetings and polite words. "keywords" are the user's own words with their place in
+    the text. "lookup" says which catalogue words belong to which of them. "ok" is False for a language that has not
+    passed the Quality Gate: then "trimmed" is the text as it came and "fallback" is "polyglot".
+    """
+    text = unicodedata.normalize("NFC", (text or "").strip())
+    given = language_code(language)
+    found = detect(text)
+    if given:
+        found = {"code": given, "name": language_name(given), "script": (EXTRA.get(given) or pg.LANGUAGES[given])[1], "confidence": 1.0, "method": "given"}
+    code = found["code"]
+    res: dict[str, Any] = {"ok": True, "language": found, "original": text, "trimmed": text, "keywords": [], "removed": [], "personal_kept": [],
+                           "lookup": [], "confirmation": "", "fallback": None, "note": "", "next_options": NEXT}
+    if code is None:
+        return {**res, "note": "no letters to detect a language from"}
+    if code not in SUPPORTED and not (given and code in lexicon()):
+        return {**res, "ok": False, "fallback": "polyglot", "note": f"{found['name']} has not passed the Quality Gate for the Language Engine. Polyglot handles it."}
+    sk = skimmer.skim(text, profile, personal=personal, drop_repeats=drop_repeats, pack=pack(code) or {"stop": pg._WORDS["en"]})
+    words = [{"text": k, "start": s, "end": e} for k, (s, e) in zip(sk["keywords"], sk["spans"], strict=True)]
+    res.update(trimmed=sk["skimmed"], keywords=words, removed=sk["removed"], personal_kept=sk["personal_kept"], confirmation=confirmation(code, sk["skimmed"]))
+    res["lookup"] = lookup(text, words, code) if code != "en" else []
+    if code not in SUPPORTED:
+        res["note"] = f"{found['name']} has not passed the Quality Gate for the Language Engine. It ran because you named it."
+    return res
+
+
+def search_words(res: dict[str, Any]) -> str:
+    """The catalogue query for a request: only used to find a skill, never sent on."""
+    return " ".join(dict.fromkeys(w for x in res["lookup"] for f in x["find"] for w in (f, SAME.get(f, f)))) if res["language"]["code"] != "en" else res["trimmed"]
+
+
+def in_language(text: str, code: str) -> bool:
+    """True when this text is already written in the language."""
+    return detect(text)["code"] in (code, None)
+
+
+def main(argv: list[str] | None = None) -> int:
+    for stream in (sys.stdin, sys.stdout):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(description="Language Engine: understand and trim a request in its own language.")
+    ap.add_argument("action", choices=["understand", "detect", "languages", "config"])
+    ap.add_argument("text", nargs="*", help="The request (or read from stdin)")
+    ap.add_argument("--language", help="Language code or name instead of detection")
+    a = ap.parse_args(argv)
+    if a.action == "config":
+        res: Any = {**load_config(), "config_path": str(config_path())}
+    elif a.action == "languages":
+        res = {"supported": {c: language_name(c) for c in SUPPORTED},
+               "polyglot": {c: n for c, (n, _, _) in pg.LANGUAGES.items() if c not in SUPPORTED}}
+    else:
+        text = " ".join(a.text) if a.text else sys.stdin.read()
+        res = detect(text) if a.action == "detect" else understand(text, a.language)
+    print(json.dumps(res, indent=2, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
