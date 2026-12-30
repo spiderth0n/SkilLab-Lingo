@@ -35,34 +35,22 @@ No model is called for any of this. Polyglot needs one call to turn the request 
 
 ## Languages
 
-| Language | Engine | Interview |
-|---|---|---|
-| Hindi, Hinglish, Spanish, Tamil, Bengali, Arabic | yes | yes |
-| English | trims only | RAID's own |
-| Chinese | only if you name it | no, use Polyglot |
-| Everything else Polyglot knows | no, goes to Polyglot | no |
+Support per language, with the latest Quality Gate scores (the run after the third fix, qwen2.5:1.5b, temperature 0; a language passes only at 100 on every seed):
 
-Chinese has no spaces between words, and the skill did not pass my quality gate in it, so by default it goes to Polyglot.
+| Language | Status | Alone (seeds 42, 43, 44) | Chained (seeds 42, 43, 44) |
+|---|---|---|---|
+| English | supported (trims only) | not scored | not scored |
+| Hindi | supported | 100, 100, 100 | 100, 86.36, 86.36 (missed on seeds 43 and 44) |
+| Spanish | supported | 100, 100, 100 | 100, 100, 100 |
+| Tamil | supported (chain path by default) | 85, 100, 100 (missed on seed 42) | 100, 100, 100 |
+| Arabic | supported | 100, 100, 100 | 100, 100, 100 |
+| Bengali | unsupported until it passes: detected, routed by Polyglot | 75, 100, 100 | 77.27, 77.27, 77.27 |
+| Hinglish | unsupported until it passes: detected, routed by Polyglot | 75, 75, 75 | 68.18, 77.27, 77.27 |
+| Chinese and every other language Polyglot knows | via Polyglot | 65, 65, 65 (Chinese) | 77.27, 77.27, 77.27 (Chinese) |
 
-### Quality gate
+The owner decided to treat Hindi and Tamil as supported even though each missed 100 on one seed in one mode: Hindi chained scored 100, 86.36, 86.36, and Tamil alone scored 85, 100, 100. Bengali and Hinglish are recognized by detection, but the Language Engine does not route them natively: the request goes to Polyglot, and the reply starts with a note saying so. Their word lists and the transliteration pre-processor stay in the code, switched off for routing, so they can come back once they pass. The rubric inputs for all six languages are unchanged.
 
-I ran the skill on the small local model `qwen2.5:1.5b` at temperature 0 with seeds 42, 43 and 44. The rubrics were committed before the first run and I haven't changed them. A language passes only at 100% on every seed. "Chained" is the Language Engine, then Skimmer, then P-Delay in one prompt.
-
-| Language | Alone | Chained |
-|---|---|---|
-| Hindi | PASS (100, 100, 100) | PASS (100, 100, 100) |
-| Spanish | PASS (100, 100, 100) | PASS (100, 100, 100) |
-| Tamil | FAIL (90, 90, 90) | PASS (100, 100, 100) |
-| Arabic | PASS (100, 100, 100) | FAIL (77, 77, 77) |
-| Bengali | FAIL (80, 80, 80) | FAIL (77, 77, 77) |
-| Hinglish | FAIL (75, 75, 75) | FAIL (91, 77, 77) |
-| Chinese | FAIL (65, 65, 65) | FAIL (77, 64, 64) |
-
-So only Hindi and Spanish pass both ways. The alone rubric also asks the skill to explain itself without a request, and that scored 67.
-
-The same text doesn't always score the same on this setup: earlier single-seed runs of it gave Tamil, Bengali and Hinglish 100 alone. I count the last full run. I also rewrote the skill's wording more than 25 times, so treat these scores as tuned to these requests.
-
-A FAIL here is about that small model following the written skill. The code in this repo doesn't use a model, and its tests pass in all six languages. That is why Tamil, Arabic, Bengali and Hinglish stay on in the engine although the skill failed a gate in them.
+The same text doesn't always score the same on this setup, and the skill wording was rewritten many times, so treat these scores as tuned to these requests. The self-explain case scored 91.67, 100, 100 in that run.
 
 ## Where it plugs in
 

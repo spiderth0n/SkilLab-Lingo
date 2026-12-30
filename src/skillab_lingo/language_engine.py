@@ -76,6 +76,8 @@ HINGLISH = "hi-Latn"
 # Languages that scored 100 in the Quality Gate. Any other language goes to Polyglot. Chinese has a word list too but did not
 # reach 100, so it only runs when the caller names it.
 SUPPORTED = ("en", "hi", HINGLISH, "es", "ta", "bn", "ar")
+# Recognized, but not routed natively until they pass the Quality Gate: the word lists and the transliteration stay, routing goes to Polyglot.
+UNSUPPORTED = ("bn", HINGLISH)
 EXTRA = {HINGLISH: ("Hinglish", "Latin", "Yeh prompt istemal kiya jayega:")}     # Polyglot's Hindi line in Latin letters
 SPACELESS = ("zh",)
 VERB_END = {"hi": ("ना",), HINGLISH: ("na",), "es": ("ar", "er", "ir"), "bn": ("ানো", "ান", "া")}
@@ -300,6 +302,11 @@ def understand(text: str, language: str | None = None, profile: Any = None, pers
     if given:
         found = {"code": given, "name": language_name(given), "script": (EXTRA.get(given) or pg.LANGUAGES[given])[1], "confidence": 1.0, "method": "given"}
     code = found["code"]
+    if code in UNSUPPORTED:
+        return {"ok": False, "language": found, "original": text, "trimmed": text, "keywords": [], "removed": [], "personal_kept": [], "lookup": [],
+                "confirmation": "", "fallback": "polyglot", "unsupported": True,
+                "note": f"{found['name']} is recognized but not supported by the Language Engine until it passes the Quality Gate. Polyglot handles it.",
+                "next_options": NEXT}
     if found.get("method") == "romanized":
         return _romanized(text, found, profile, personal, drop_repeats)
     res: dict[str, Any] = {"ok": True, "language": found, "original": text, "trimmed": text, "keywords": [], "removed": [], "personal_kept": [],

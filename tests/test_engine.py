@@ -22,6 +22,10 @@ POLITE = {"hi": "कृपया|धन्यवाद", "es": "Hola|Gracias", "
 def test_trims_in_its_own_language(code):
     text, want, find = ASKS[code]
     res = understand(text)
+    if code in le.UNSUPPORTED:      # recognized, but routing goes to Polyglot until it passes the Quality Gate
+        assert not res["ok"] and res["fallback"] == "polyglot" and res["language"]["code"] == code and res["trimmed"] == text
+        assert "Polyglot" in res["note"]
+        return
     assert res["ok"] and res["language"]["code"] == code
     assert want is None or res["trimmed"] == want
     assert not re.search(POLITE[code], res["trimmed"])
@@ -33,6 +37,9 @@ def test_trims_in_its_own_language(code):
 def test_every_word_comes_from_the_user(code):
     text, _, _ = ASKS[code]
     res = understand(text)
+    if code in le.UNSUPPORTED:
+        assert res["fallback"] == "polyglot" and res["keywords"] == [] and res["lookup"] == []
+        return
     left = iter(text)       # the trimmed request is the text with pieces taken out, in the same order
     assert all(c in left for c in re.sub(r"\s", "", res["trimmed"]))
     for k in res["keywords"]:
@@ -45,7 +52,7 @@ def test_every_word_comes_from_the_user(code):
 
 @pytest.mark.parametrize("text, find", [
     ("இந்த ஒப்பந்தத்தைச் சரிபார்க்கவும்", {"contract", "check"}), ("இந்தக் கூட்டத்தின் சுருக்கம் எழுது", {"meeting", "summary", "write"}),
-    ("এই চুক্তি পরীক্ষা করো", {"contract", "check"}), ("Revisa este contrato", {"contract"}), ("राजू के लिए अनुबंध की समीक्षा करें", {"contract", "review"}),
+("Revisa este contrato", {"contract"}), ("राजू के लिए अनुबंध की समीक्षा करें", {"contract", "review"}),
 ])
 def test_word_endings(text, find):
     assert find <= set(search_words(understand(text)).split())
@@ -99,3 +106,9 @@ def test_off_by_default(tmp_path, monkeypatch):
     assert le.load_config()["enabled"] is True
     monkeypatch.setenv("SKILLAB_LANGUAGE_ENGINE", "off")
     assert le.load_config()["enabled"] is False
+
+
+def test_bengali_word_lists_are_kept_while_routing_is_off():
+    # the lists stay, so Bengali can come back once it passes; only routing is gated
+    assert le.pack("bn") and le.lexicon()["bn"]["concepts"]
+    assert le.concepts("চুক্তি", "bn") or le.concepts("পরীক্ষা", "bn")
