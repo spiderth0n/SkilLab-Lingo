@@ -24,6 +24,11 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
+try:
+    from . import translit
+except ImportError:      # run as a script, as the skill does
+    import translit
+
 HINT = ("The Language Engine uses Polyglot's language detection and Skimmer's trimmer. Install SkilLab-Router, or set SKILLAB_SKILLS_PATH "
         "to a checkout of https://github.com/spiderth0n/SkilLab-SKILLS (branch SkilLab-SKILLS-V1).")
 
@@ -62,6 +67,7 @@ def _file(path: Path) -> Any:
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
+
 
 
 pg, skimmer = _parts()
@@ -130,10 +136,32 @@ def _norm(word: str) -> str:
     return unicodedata.normalize("NFC", unicodedata.normalize("NFD", w).replace("\u093c", ""))       # ज़ and ज are typed for the same word
 
 
+ARABIC_WORDS = {"من", "في", "على", "إلى", "الى", "هذا", "هذه", "التي", "الذي", "مع", "عن", "أن", "لا", "ما", "هل", "ثم", "كان", "هو", "هي",
+                "من فضلك", "شكرا", "مرحبا", "اكتب", "رسالة"}
+PERSIAN_URDU = re.compile("[پچژگٹڈڑںےھہ]")      # letters Persian or Urdu use and Arabic does not
+PERSIAN_URDU_WORDS = {"این", "است", "را", "برای", "که", "می", "یک", "با", "از", "به", "کنید", "کن", "های", "لطفا",
+                      "ہے", "ہیں", "کا", "کی", "کے", "کو", "میں", "اور", "یہ", "وہ", "کیا", "نہیں", "براہ", "کرم", "کر", "کریں"}
+
+
+def arabic_despite_letters(text: str) -> bool:
+    """ک and ی are the Persian and Urdu shapes of Arabic ك and ي, and Arabic keyboards and fonts use them too.
+    Text with those two letters but no letter or word that only Persian or Urdu uses, and with Arabic words, is Arabic."""
+    if PERSIAN_URDU.search(text):
+        return False
+    words = set(re.findall(r"[\w]+", text))
+    if words & PERSIAN_URDU_WORDS:
+        return False
+    return bool(words & ARABIC_WORDS) or any(w.startswith("ال") for w in words)
+
+
 def detect(text: str) -> dict[str, Any]:
     found = pg.detect(text)
+    if found["code"] in ("fa", "ur") and arabic_despite_letters(text):
+        return {**found, "code": "ar", "name": "Arabic", "method": "arabic-letters"}
     if found["script"] != "Latin":
         return found
+    if translit.romanized_bengali(text):
+        return {"code": "bn", "name": "Bengali", "script": "Latin", "confidence": 0.8, "method": "romanized"}
     words = re.findall(r"[^\W\d_]+", pg._strip(text).lower())
     marks = set(lexicon()[HINGLISH]["markers"])
     hits = [w for w in words if w in marks]
@@ -272,6 +300,8 @@ def understand(text: str, language: str | None = None, profile: Any = None, pers
     if given:
         found = {"code": given, "name": language_name(given), "script": (EXTRA.get(given) or pg.LANGUAGES[given])[1], "confidence": 1.0, "method": "given"}
     code = found["code"]
+    if found.get("method") == "romanized":
+        return _romanized(text, found, profile, personal, drop_repeats)
     res: dict[str, Any] = {"ok": True, "language": found, "original": text, "trimmed": text, "keywords": [], "removed": [], "personal_kept": [],
                            "lookup": [], "confirmation": "", "fallback": None, "note": "", "next_options": NEXT}
     if code is None:
@@ -285,6 +315,26 @@ def understand(text: str, language: str | None = None, profile: Any = None, pers
     if code not in SUPPORTED:
         res["note"] = f"{found['name']} has not passed the Quality Gate for the Language Engine. It ran because you named it."
     return res
+
+
+def _romanized(text: str, found: dict[str, Any], profile: Any, personal: list[str] | None, drop_repeats: bool) -> dict[str, Any]:
+    """Romanized Bengali: comprehend the Bengali-script form, then give back the person's own Latin words."""
+    native = translit.to_bengali(text)
+    res = understand(native, "bn", profile, personal, drop_repeats)
+    words = text.split()
+    keep = [w for w in words if translit.to_bengali(w).strip("।,.!?") not in {r.strip("।,.!?") for r in res["removed"]}]
+    return {**res, "original": text, "trimmed": " ".join(keep), "removed": [w for w in words if w not in keep],
+            "keywords": [], "lookup": res["lookup"], "confirmation": confirmation("bn", " ".join(keep)),
+            "note": "Romanized Bengali, read in Bengali script: " + res["trimmed"]}
+
+
+def fingerprint(profile: dict[str, Any] | None, text: str = "") -> dict[str, Any]:
+    """Linguistic fingerprint: the style the style-twin modulator captured, plus the language this text is in."""
+    prof = (profile or {}).get("style_profile", profile) or {}
+    traits = prof.get("traits") or {}
+    lang = detect(text) if text else {"code": None, "name": None}
+    return {"profile_id": prof.get("profile_id"), "traits": traits, "language": {"code": lang["code"], "name": lang["name"]},
+            "script": "Latin" if text and text.isascii() else (lang.get("script") if text else None)}
 
 
 def search_words(res: dict[str, Any]) -> str:

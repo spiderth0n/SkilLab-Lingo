@@ -19,7 +19,7 @@ def test_the_parts_come_from_elsewhere():
     assert le.confirmation("hi", "x") == le.pg.confirmation("hi", "x")
 
 
-@pytest.mark.parametrize("name", ["language_engine.py", "lexicon.json"])
+@pytest.mark.parametrize("name", ["language_engine.py", "lexicon.json", "translit.py"])
 def test_the_skill_has_the_same_file(name):
     places = [Path(os.environ["SKILLAB_SKILLS_PATH"])] if os.environ.get("SKILLAB_SKILLS_PATH") else [ROOT.parent / f for f in ("skills", "SKILLS", "SkilLab-SKILLS")]
     found = [f for p in places if (f := p / "skills/handy/productivity/language-engine/scripts" / name).is_file()]
