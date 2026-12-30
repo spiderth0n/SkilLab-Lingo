@@ -59,7 +59,7 @@ Next options:
 3. Discard the text
 ~~~
 
-For a question about what happens to text in an unknown language, the response follows this shape:
+For a question about what happens to text in an unknown language, the answer is exactly this text, from Summary to the last numbered choice:
 
 ~~~text
 Summary: When the language cannot be found, the text is flagged, a short sample is kept and it is queued for human review; no language is guessed.
@@ -83,3 +83,5 @@ Next options:
 ## Licence
 
 Original work by spiderth0n, MIT licence.
+
+**FINAL RULE: even when you explain what the handler does, the last part of your reply is the line "Next options:" and three numbered choices.**
