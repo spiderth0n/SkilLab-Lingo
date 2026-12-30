@@ -69,12 +69,14 @@ Set `SKILLAB_LANGUAGE_ENGINE=on`, or ask for it per request. It is off by defaul
 
 | Door | How |
 |---|---|
-| Command line | `skillab-lingo understand`, `detect`, `languages`, `config` |
-| HTTP | `skillab-lingo serve`, then `POST /v1/understand` and `POST /v1/detect` on port 8792 |
-| MCP | `skillab-lingo mcp`: `lingo_understand`, `lingo_detect`, `lingo_languages` |
+| Command line | `skillab-lingo understand`, `detect`, `languages`, `config`, `unknown`, `review-queue` |
+| HTTP | `skillab-lingo serve`, then `POST /v1/understand`, `POST /v1/detect`, `POST /v1/unknown` and `GET /v1/review-queue` on port 8792 |
+| MCP | `skillab-lingo mcp`: `lingo_understand`, `lingo_detect`, `lingo_languages`, `lingo_unknown`, `lingo_review_queue` |
 | Python | `from skillab_lingo import understand` |
 
-The HTTP server listens on this machine only. For any other address you have to set `SKILLAB_LINGO_KEY`. Nothing you send is stored.
+The HTTP server listens on this machine only. For any other address you have to set `SKILLAB_LINGO_KEY`. Understand and detect store nothing.
+
+When detection finds no language, the [unknown-language handler](skills/unknown-language-handler/SKILL.md) does not guess: it flags the text and saves a sample of at most 200 characters to a local review queue (`~/.skillab/lingo/review-queue.jsonl`, or `SKILLAB_LINGO_REVIEW_QUEUE`), keeping up to 500 samples. Only text that looks like an injection attempt goes to MalSkill instead.
 
 ## The word lists
 
