@@ -1,6 +1,6 @@
 ---
 name: unknown-language-handler
-description: The Unknown-Language Handler deals with text whose language cannot be found. It never guesses a language. It flags the text as unknown, keeps a sample of at most 200 characters, and queues it for a person to review. Only when the text looks like an injection attempt, such as hidden or bidi control characters, mixed-script homoglyphs or instruction-like payloads, does it hand the text to MalSkill instead of the review queue. Use when a request's language is unknown or unclear, or when someone asks what happens to text in an unknown language.
+description: The Unknown-Language Handler processes text whose language cannot be found. It never guesses a language. It flags the text as unknown, keeps a sample of at most 200 characters, and queues it for a person to review. Only when the text looks like an injection attempt, such as hidden or bidi control characters, mixed-script homoglyphs or instruction-like payloads, does it hand the text to MalSkill instead of the review queue. Use when a request's language is unknown or unclear, or when someone asks what happens to text in an unknown language.
 license: MIT
 metadata:
   version: 1.0.0
