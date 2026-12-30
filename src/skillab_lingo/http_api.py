@@ -63,6 +63,10 @@ def make_server(service: Service, host: str = "127.0.0.1", port: int = 8792) -> 
                     return self._send(200, service.understand(b["text"], b.get("language"), b.get("personal")))
                 if self.command == "POST" and path == "/v1/detect":
                     return self._send(200, service.detect(self._body()["text"]))
+                if self.command == "POST" and path == "/v1/unknown":
+                    return self._send(200, service.unknown(self._body()["text"]))
+                if self.command == "GET" and path == "/v1/review-queue":
+                    return self._send(200, service.review_queue())
                 if self.command == "GET" and path == "/v1/languages":
                     return self._send(200, service.languages())
                 return self._send(404, {"error": "no such address", "next_options": ["POST /v1/understand", "GET /v1/languages"]})

@@ -23,6 +23,12 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument("--json", action="store_true")
         if name == "understand":
             p.add_argument("--language", help="language code or name instead of detection")
+    p = sub.add_parser("unknown", help="flag text whose language is not found and queue it for review")
+    p.add_argument("text", nargs="*")
+    sub.add_parser("review-queue", help="unknown-language samples waiting for review")
+    p = sub.add_parser("review", help="say which language a queued sample is in")
+    p.add_argument("review_id")
+    p.add_argument("language")
     sub.add_parser("languages", help="which languages it handles, and which go to Polyglot")
     sub.add_parser("config", help="whether it is on, and where its config file is")
     p = sub.add_parser("serve", help="HTTP API")
@@ -60,7 +66,13 @@ def _run(a: argparse.Namespace, ap: argparse.ArgumentParser) -> int:
             print(f"Your keywords: {', '.join(k['text'] for k in res['keywords'])}")
             _options(res["next_options"])
         return 0 if a.cmd == "detect" or res["ok"] else 1
-    if a.cmd == "languages":
+    if a.cmd == "unknown":
+        print(json.dumps(Service.unknown(" ".join(a.text) if a.text else sys.stdin.read()), indent=2, ensure_ascii=False))
+    elif a.cmd == "review-queue":
+        print(json.dumps(Service.review_queue(), indent=2, ensure_ascii=False))
+    elif a.cmd == "review":
+        print(json.dumps(Service.resolve(a.review_id, a.language), indent=2, ensure_ascii=False))
+    elif a.cmd == "languages":
         print(json.dumps(Service.languages(), indent=2, ensure_ascii=False))
     elif a.cmd == "config":
         print(json.dumps({**le.load_config(), "config_path": str(le.config_path())}, indent=2, ensure_ascii=False))

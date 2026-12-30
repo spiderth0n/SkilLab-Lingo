@@ -18,6 +18,7 @@ from .language_engine import (
     understand,
 )
 from .service import Service
+from .unknown import check as unknown_check
 
 __all__ = ["SUPPORTED", "PartsMissing", "Service", "__version__", "confirmation", "detect", "in_language", "language_code", "language_name",
-           "load_config", "pack", "search_words", "understand"]
+           "load_config", "pack", "search_words", "understand", "unknown_check"]
