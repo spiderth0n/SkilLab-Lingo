@@ -45,7 +45,21 @@ def test_unknown_language_handler_copies_agree():
 
     for name in ("language_engine.py", "lexicon.json", "translit.py"):
         assert read(skill / "scripts" / name) == read(SRC / name), name
-    assert read(skill / "SKILL.md") == read(ROOT / "skills/unknown-language-handler/SKILL.md")
+    own = ROOT / "skills/unknown-language-handler/SKILL.md"
+    if own.is_file():
+        ours = read(own)
+    else:
+        # CI checks SkilLab-SKILLS out into Lingo's skills/ folder, which hides Lingo's own copy.
+        import shutil
+        import subprocess
+
+        if not shutil.which("git"):
+            pytest.skip("Lingo's copy is hidden by the SKILLS checkout and git is not available")
+        shown = subprocess.run(["git", "-C", str(ROOT), "show", "HEAD:skills/unknown-language-handler/SKILL.md"],
+                               capture_output=True)
+        assert shown.returncode == 0, shown.stderr.decode("utf-8", "replace")
+        ours = shown.stdout.decode("utf-8").replace("\r\n", "\n").encode("utf-8")
+    assert read(skill / "SKILL.md") == ours
     # The skill's copy can also run as a script; everything after that import is the same.
     marker = b"SAMPLE_CHARS = "
     assert read(skill / "scripts/unknown.py").split(marker, 1)[1] == read(SRC / "unknown.py").split(marker, 1)[1]
