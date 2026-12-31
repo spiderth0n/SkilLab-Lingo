@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main, SkilLab-Lingo-V1]
+    branches: [main, SkilLab-Lingo-V1, SkilLab-Lingo-V2]
   pull_request:
   workflow_dispatch:
 
@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
-        with: { repository: spiderth0n/SkilLab-SKILLS, ref: SkilLab-SKILLS-V1, path: skills }
+        with: { repository: spiderth0n/SkilLab-SKILLS, ref: SkilLab-SKILLS-V2, path: skills }
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
@@ -35,7 +35,7 @@ jobs:
         run: skillab-lingo understand "Hola, resume esta reunión. ¡Gracias!"
 
   chain:
-    name: Ved to Firebox in Hindi, on the V1 branches
+    name: Ved to Firebox in Hindi, on the V2 branches
     runs-on: ubuntu-latest
     env:
       SKILLAB_LINGO_REQUIRE_CHAIN: "1"
@@ -46,17 +46,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
-        with: { repository: spiderth0n/SkilLab, ref: SkilLabV1, path: root }
+        with: { repository: spiderth0n/SkilLab, ref: SkilLabV2, path: root }
       - uses: actions/checkout@v4
-        with: { repository: spiderth0n/SkilLab-Router, ref: SkilLab-Router-V1, path: router }
+        with: { repository: spiderth0n/SkilLab-Router, ref: SkilLab-Router-V2, path: router }
       - uses: actions/checkout@v4
-        with: { repository: spiderth0n/SkilLab-Firebox, ref: SkilLab-Firebox-V1, path: firebox }
+        with: { repository: spiderth0n/SkilLab-Firebox, ref: SkilLab-Firebox-V2, path: firebox }
       - uses: actions/checkout@v4
-        with: { repository: spiderth0n/SkilLab-Ved, ref: SkilLab-Ved-V1, path: ved }
+        with: { repository: spiderth0n/SkilLab-Ved, ref: SkilLab-Ved-V2, path: ved }
       - uses: actions/checkout@v4
-        with: { repository: spiderth0n/SkilLab-SKILLS, ref: SkilLab-SKILLS-V1, path: skills }
+        with: { repository: spiderth0n/SkilLab-SKILLS, ref: SkilLab-SKILLS-V2, path: skills }
       - uses: actions/checkout@v4
-        with: { repository: spiderth0n/SkilLab-RAID, ref: SkilLab-RAID-V1, path: raid }
+        with: { repository: spiderth0n/SkilLab-RAID, ref: SkilLab-RAID-V2, path: raid }
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
