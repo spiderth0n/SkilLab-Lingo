@@ -58,10 +58,10 @@ jobs:
           ### Commits ahead of `main`
           EOF
           )
-          BODY="${BODY}
-          ```
-          ${COMMITS}
-          ```"
+          BODY_FILE="$(mktemp)"
+          trap 'rm -f "$BODY_FILE"' EXIT
+          FENCE='```'
+          printf '%s\n\n%s\n%s\n%s\n' "$BODY" "$FENCE" "$COMMITS" "$FENCE" > "$BODY_FILE"
 
           if [ "$DRY_RUN" = "true" ]; then
             echo "Dry run enabled. Would open/refresh PR: $TITLE" >> "$GITHUB_STEP_SUMMARY"
@@ -70,9 +70,8 @@ jobs:
 
           EXISTING=$(gh pr list --base main --head "SkilLab-Lingo-V2" --state open --json number --jq '.[0].number // empty')
           if [ -n "$EXISTING" ]; then
-            gh pr edit "$EXISTING" --title "$TITLE" --body "$BODY"
-            echo "Refreshed existing PR #$EXISTING (no auto-merge)." >> "$GITHUB_STEP_SUMMARY"
+            echo "Existing PR #$EXISTING already reflects the latest commits (no auto-merge)." >> "$GITHUB_STEP_SUMMARY"
           else
-            URL=$(gh pr create --base main --head "SkilLab-Lingo-V2" --title "$TITLE" --body "$BODY")
+            URL=$(gh pr create --base main --head "SkilLab-Lingo-V2" --title "$TITLE" --body-file "$BODY_FILE")
             echo "Opened promotion PR: $URL (no auto-merge)." >> "$GITHUB_STEP_SUMMARY"
           fi

@@ -9,8 +9,9 @@ from pathlib import Path
 
 import pytest
 
-from skillab_lingo import cli, http_api, mcp_server, pack_builder as pb
+from skillab_lingo import cli, http_api, mcp_server
 from skillab_lingo import language_engine as le
+from skillab_lingo import pack_builder as pb
 from skillab_lingo.service import Service
 
 
