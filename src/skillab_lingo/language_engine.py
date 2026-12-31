@@ -77,7 +77,7 @@ HINGLISH = "hi-Latn"
 # reach 100, so it only runs when the caller names it.
 SUPPORTED = ("en", "hi", HINGLISH, "es", "ta", "bn", "ar")
 # Recognized, but not routed natively until they pass the Quality Gate: the word lists and the transliteration stay, routing goes to Polyglot.
-UNSUPPORTED = ("bn", HINGLISH)
+UNSUPPORTED = (HINGLISH,)
 EXTRA = {HINGLISH: ("Hinglish", "Latin", "Yeh prompt istemal kiya jayega:")}     # Polyglot's Hindi line in Latin letters
 SPACELESS = ("zh",)
 VERB_END = {"hi": ("ना",), HINGLISH: ("na",), "es": ("ar", "er", "ir"), "bn": ("ানো", "ান", "া")}
