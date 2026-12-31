@@ -1,0 +1,3594 @@
+{
+  "version": 1,
+  "source": "CLDR/ISO-639 catalog + Python unicodedata dynamic script spans",
+  "language_count": 437,
+  "scripts": {
+    "Adlam": [
+      [
+        125184,
+        125259
+      ]
+    ],
+    "Arabic": [
+      [
+        1552,
+        1791
+      ],
+      [
+        1872,
+        1919
+      ],
+      [
+        2160,
+        2303
+      ],
+      [
+        64336,
+        64433
+      ],
+      [
+        64467,
+        64829
+      ],
+      [
+        64848,
+        64967
+      ],
+      [
+        65136,
+        65276
+      ],
+      [
+        126464,
+        126651
+      ]
+    ],
+    "Armenian": [
+      [
+        1329,
+        1416
+      ],
+      [
+        64275,
+        64279
+      ]
+    ],
+    "Balinese": [
+      [
+        6912,
+        6988
+      ],
+      [
+        7019,
+        7027
+      ]
+    ],
+    "Bamum": [
+      [
+        42656,
+        42737
+      ],
+      [
+        92160,
+        92728
+      ]
+    ],
+    "Batak": [
+      [
+        7104,
+        7155
+      ]
+    ],
+    "Bengali": [
+      [
+        2432,
+        2558
+      ]
+    ],
+    "Canadian_Aboriginal": [
+      [
+        5121,
+        5759
+      ],
+      [
+        6320,
+        6389
+      ],
+      [
+        72368,
+        72383
+      ]
+    ],
+    "Cherokee": [
+      [
+        5024,
+        5117
+      ],
+      [
+        43888,
+        43967
+      ]
+    ],
+    "Coptic": [
+      [
+        994,
+        1007
+      ],
+      [
+        11392,
+        11507
+      ],
+      [
+        66272,
+        66272
+      ]
+    ],
+    "Cyrillic": [
+      [
+        1024,
+        1327
+      ],
+      [
+        7296,
+        7304
+      ],
+      [
+        7467,
+        7467
+      ],
+      [
+        42560,
+        42606
+      ],
+      [
+        42623,
+        42651
+      ],
+      [
+        122961,
+        122986
+      ]
+    ],
+    "Devanagari": [
+      [
+        2304,
+        2431
+      ],
+      [
+        43250,
+        43263
+      ]
+    ],
+    "Ethiopic": [
+      [
+        4608,
+        4959
+      ],
+      [
+        4992,
+        5007
+      ],
+      [
+        11648,
+        11742
+      ],
+      [
+        43777,
+        43822
+      ],
+      [
+        124896,
+        124926
+      ]
+    ],
+    "Georgian": [
+      [
+        4256,
+        4351
+      ],
+      [
+        7312,
+        7359
+      ],
+      [
+        11520,
+        11565
+      ]
+    ],
+    "Glagolitic": [
+      [
+        11264,
+        11359
+      ]
+    ],
+    "Greek": [
+      [
+        880,
+        1023
+      ],
+      [
+        7462,
+        7466
+      ],
+      [
+        7526,
+        7530
+      ],
+      [
+        7936,
+        8188
+      ],
+      [
+        43877,
+        43877
+      ]
+    ],
+    "Gujarati": [
+      [
+        2689,
+        2787
+      ],
+      [
+        2809,
+        2815
+      ]
+    ],
+    "Gurmukhi": [
+      [
+        2561,
+        2654
+      ],
+      [
+        2672,
+        2677
+      ]
+    ],
+    "Han": [
+      [
+        13312,
+        19903
+      ],
+      [
+        19968,
+        40959
+      ],
+      [
+        63744,
+        64217
+      ],
+      [
+        131072,
+        173791
+      ],
+      [
+        173824,
+        192093
+      ],
+      [
+        194560,
+        195101
+      ]
+    ],
+    "Hangul": [
+      [
+        4352,
+        4607
+      ],
+      [
+        12334,
+        12335
+      ],
+      [
+        12593,
+        12686
+      ],
+      [
+        43360,
+        43388
+      ],
+      [
+        44032,
+        55291
+      ]
+    ],
+    "Hebrew": [
+      [
+        1425,
+        1522
+      ],
+      [
+        64285,
+        64335
+      ]
+    ],
+    "Javanese": [
+      [
+        43392,
+        43471
+      ]
+    ],
+    "Kana": [
+      [
+        12353,
+        12543
+      ],
+      [
+        12784,
+        12799
+      ],
+      [
+        110576,
+        110593
+      ],
+      [
+        110879,
+        110898
+      ],
+      [
+        110928,
+        110951
+      ]
+    ],
+    "Kannada": [
+      [
+        3200,
+        3315
+      ]
+    ],
+    "Khmer": [
+      [
+        6016,
+        6109
+      ]
+    ],
+    "Lao": [
+      [
+        3713,
+        3807
+      ]
+    ],
+    "Latin": [
+      [
+        65,
+        122
+      ],
+      [
+        192,
+        687
+      ],
+      [
+        7424,
+        7461
+      ],
+      [
+        7522,
+        7578
+      ],
+      [
+        7680,
+        7935
+      ],
+      [
+        42786,
+        42969
+      ],
+      [
+        43824,
+        43880
+      ],
+      [
+        122624,
+        122666
+      ]
+    ],
+    "Malayalam": [
+      [
+        3328,
+        3427
+      ],
+      [
+        3450,
+        3455
+      ]
+    ],
+    "Meetei_Mayek": [
+      [
+        43744,
+        43766
+      ],
+      [
+        43968,
+        44013
+      ]
+    ],
+    "Mongolian": [
+      [
+        6155,
+        6159
+      ],
+      [
+        6176,
+        6314
+      ]
+    ],
+    "Myanmar": [
+      [
+        4096,
+        4159
+      ],
+      [
+        4176,
+        4253
+      ],
+      [
+        43488,
+        43518
+      ],
+      [
+        43616,
+        43647
+      ]
+    ],
+    "NKo": [
+      [
+        1994,
+        2045
+      ]
+    ],
+    "Ol_Chiki": [
+      [
+        7258,
+        7293
+      ]
+    ],
+    "Oriya": [
+      [
+        2817,
+        2929
+      ]
+    ],
+    "Osmanya": [
+      [
+        66688,
+        66717
+      ]
+    ],
+    "Sinhala": [
+      [
+        3457,
+        3551
+      ],
+      [
+        3570,
+        3571
+      ]
+    ],
+    "Sundanese": [
+      [
+        7040,
+        7103
+      ]
+    ],
+    "Syriac": [
+      [
+        1808,
+        1871
+      ],
+      [
+        2144,
+        2154
+      ]
+    ],
+    "Tamil": [
+      [
+        2946,
+        3031
+      ]
+    ],
+    "Telugu": [
+      [
+        3072,
+        3171
+      ]
+    ],
+    "Thaana": [
+      [
+        1920,
+        1969
+      ]
+    ],
+    "Thai": [
+      [
+        3585,
+        3662
+      ]
+    ],
+    "Tibetan": [
+      [
+        3840,
+        3840
+      ],
+      [
+        3864,
+        3865
+      ],
+      [
+        3893,
+        4038
+      ]
+    ],
+    "Tifinagh": [
+      [
+        11568,
+        11647
+      ]
+    ],
+    "Vai": [
+      [
+        42240,
+        42539
+      ]
+    ]
+  },
+  "languages": {
+    "en": {
+      "code": "en",
+      "name": "English",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hi": {
+      "code": "hi",
+      "name": "Hindi",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hi-Latn": {
+      "code": "hi-Latn",
+      "name": "Hinglish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mr": {
+      "code": "mr",
+      "name": "Marathi",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gu": {
+      "code": "gu",
+      "name": "Gujarati",
+      "script": "Gujarati",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bn": {
+      "code": "bn",
+      "name": "Bengali",
+      "script": "Bengali",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ta": {
+      "code": "ta",
+      "name": "Tamil",
+      "script": "Tamil",
+      "rtl": false,
+      "spaceless": false
+    },
+    "te": {
+      "code": "te",
+      "name": "Telugu",
+      "script": "Telugu",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kn": {
+      "code": "kn",
+      "name": "Kannada",
+      "script": "Kannada",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ml": {
+      "code": "ml",
+      "name": "Malayalam",
+      "script": "Malayalam",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pa": {
+      "code": "pa",
+      "name": "Punjabi",
+      "script": "Gurmukhi",
+      "rtl": false,
+      "spaceless": false
+    },
+    "or": {
+      "code": "or",
+      "name": "Odia",
+      "script": "Oriya",
+      "rtl": false,
+      "spaceless": false
+    },
+    "as": {
+      "code": "as",
+      "name": "Assamese",
+      "script": "Bengali",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ur": {
+      "code": "ur",
+      "name": "Urdu",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "ne": {
+      "code": "ne",
+      "name": "Nepali",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "si": {
+      "code": "si",
+      "name": "Sinhala",
+      "script": "Sinhala",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sa": {
+      "code": "sa",
+      "name": "Sanskrit",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ks": {
+      "code": "ks",
+      "name": "Kashmiri",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "sd": {
+      "code": "sd",
+      "name": "Sindhi",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "kok": {
+      "code": "kok",
+      "name": "Konkani",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mai": {
+      "code": "mai",
+      "name": "Maithili",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bho": {
+      "code": "bho",
+      "name": "Bhojpuri",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "doi": {
+      "code": "doi",
+      "name": "Dogri",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mni": {
+      "code": "mni",
+      "name": "Manipuri",
+      "script": "Meetei_Mayek",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sat": {
+      "code": "sat",
+      "name": "Santali",
+      "script": "Ol_Chiki",
+      "rtl": false,
+      "spaceless": false
+    },
+    "brx": {
+      "code": "brx",
+      "name": "Bodo",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mag": {
+      "code": "mag",
+      "name": "Magahi",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hne": {
+      "code": "hne",
+      "name": "Chhattisgarhi",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "awa": {
+      "code": "awa",
+      "name": "Awadhi",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "raj": {
+      "code": "raj",
+      "name": "Rajasthani",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mwr": {
+      "code": "mwr",
+      "name": "Marwari",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gom": {
+      "code": "gom",
+      "name": "Goan Konkani",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "new": {
+      "code": "new",
+      "name": "Newari",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tcy": {
+      "code": "tcy",
+      "name": "Tulu",
+      "script": "Kannada",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bh": {
+      "code": "bh",
+      "name": "Bihari",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "dv": {
+      "code": "dv",
+      "name": "Divehi",
+      "script": "Thaana",
+      "rtl": true,
+      "spaceless": false
+    },
+    "dz": {
+      "code": "dz",
+      "name": "Dzongkha",
+      "script": "Tibetan",
+      "rtl": false,
+      "spaceless": true
+    },
+    "bo": {
+      "code": "bo",
+      "name": "Tibetan",
+      "script": "Tibetan",
+      "rtl": false,
+      "spaceless": true
+    },
+    "pnb": {
+      "code": "pnb",
+      "name": "Western Punjabi",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "skr": {
+      "code": "skr",
+      "name": "Saraiki",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "bal": {
+      "code": "bal",
+      "name": "Balochi",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "brh": {
+      "code": "brh",
+      "name": "Brahui",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "hno": {
+      "code": "hno",
+      "name": "Northern Hindko",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "khw": {
+      "code": "khw",
+      "name": "Khowar",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "scl": {
+      "code": "scl",
+      "name": "Shina",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "syl": {
+      "code": "syl",
+      "name": "Sylheti",
+      "script": "Bengali",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ctg": {
+      "code": "ctg",
+      "name": "Chittagonian",
+      "script": "Bengali",
+      "rtl": false,
+      "spaceless": false
+    },
+    "rhg": {
+      "code": "rhg",
+      "name": "Rohingya",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "bfy": {
+      "code": "bfy",
+      "name": "Bagheli",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bns": {
+      "code": "bns",
+      "name": "Bundeli",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bgc": {
+      "code": "bgc",
+      "name": "Haryanvi",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gbm": {
+      "code": "gbm",
+      "name": "Garhwali",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kfy": {
+      "code": "kfy",
+      "name": "Kumaoni",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "xnr": {
+      "code": "xnr",
+      "name": "Kangri",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kfr": {
+      "code": "kfr",
+      "name": "Kachchi",
+      "script": "Gujarati",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bhb": {
+      "code": "bhb",
+      "name": "Bhili",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gon": {
+      "code": "gon",
+      "name": "Gondi",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kru": {
+      "code": "kru",
+      "name": "Kurukh",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "unr": {
+      "code": "unr",
+      "name": "Mundari",
+      "script": "Devanagari",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hoc": {
+      "code": "hoc",
+      "name": "Ho",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kha": {
+      "code": "kha",
+      "name": "Khasi",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lus": {
+      "code": "lus",
+      "name": "Mizo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "grt": {
+      "code": "grt",
+      "name": "Garo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "es": {
+      "code": "es",
+      "name": "Spanish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fr": {
+      "code": "fr",
+      "name": "French",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "de": {
+      "code": "de",
+      "name": "German",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pt": {
+      "code": "pt",
+      "name": "Portuguese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "it": {
+      "code": "it",
+      "name": "Italian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nl": {
+      "code": "nl",
+      "name": "Dutch",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pl": {
+      "code": "pl",
+      "name": "Polish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ro": {
+      "code": "ro",
+      "name": "Romanian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "cs": {
+      "code": "cs",
+      "name": "Czech",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sk": {
+      "code": "sk",
+      "name": "Slovak",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hu": {
+      "code": "hu",
+      "name": "Hungarian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sv": {
+      "code": "sv",
+      "name": "Swedish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "no": {
+      "code": "no",
+      "name": "Norwegian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nb": {
+      "code": "nb",
+      "name": "Norwegian Bokmal",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nn": {
+      "code": "nn",
+      "name": "Norwegian Nynorsk",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "da": {
+      "code": "da",
+      "name": "Danish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fi": {
+      "code": "fi",
+      "name": "Finnish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "et": {
+      "code": "et",
+      "name": "Estonian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lv": {
+      "code": "lv",
+      "name": "Latvian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lt": {
+      "code": "lt",
+      "name": "Lithuanian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "is": {
+      "code": "is",
+      "name": "Icelandic",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fo": {
+      "code": "fo",
+      "name": "Faroese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ga": {
+      "code": "ga",
+      "name": "Irish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gd": {
+      "code": "gd",
+      "name": "Scottish Gaelic",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "cy": {
+      "code": "cy",
+      "name": "Welsh",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "br": {
+      "code": "br",
+      "name": "Breton",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kw": {
+      "code": "kw",
+      "name": "Cornish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gv": {
+      "code": "gv",
+      "name": "Manx",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "eu": {
+      "code": "eu",
+      "name": "Basque",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ca": {
+      "code": "ca",
+      "name": "Catalan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gl": {
+      "code": "gl",
+      "name": "Galician",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ast": {
+      "code": "ast",
+      "name": "Asturian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "oc": {
+      "code": "oc",
+      "name": "Occitan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "co": {
+      "code": "co",
+      "name": "Corsican",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sc": {
+      "code": "sc",
+      "name": "Sardinian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "scn": {
+      "code": "scn",
+      "name": "Sicilian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nap": {
+      "code": "nap",
+      "name": "Neapolitan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "vec": {
+      "code": "vec",
+      "name": "Venetian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lmo": {
+      "code": "lmo",
+      "name": "Lombard",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pms": {
+      "code": "pms",
+      "name": "Piedmontese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fur": {
+      "code": "fur",
+      "name": "Friulian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "rm": {
+      "code": "rm",
+      "name": "Romansh",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lb": {
+      "code": "lb",
+      "name": "Luxembourgish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fy": {
+      "code": "fy",
+      "name": "Western Frisian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nds": {
+      "code": "nds",
+      "name": "Low German",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gsw": {
+      "code": "gsw",
+      "name": "Swiss German",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bar": {
+      "code": "bar",
+      "name": "Bavarian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ksh": {
+      "code": "ksh",
+      "name": "Colognian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "vls": {
+      "code": "vls",
+      "name": "West Flemish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "li": {
+      "code": "li",
+      "name": "Limburgish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "wa": {
+      "code": "wa",
+      "name": "Walloon",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hr": {
+      "code": "hr",
+      "name": "Croatian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bs": {
+      "code": "bs",
+      "name": "Bosnian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sl": {
+      "code": "sl",
+      "name": "Slovenian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sq": {
+      "code": "sq",
+      "name": "Albanian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mt": {
+      "code": "mt",
+      "name": "Maltese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hsb": {
+      "code": "hsb",
+      "name": "Upper Sorbian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "dsb": {
+      "code": "dsb",
+      "name": "Lower Sorbian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "csb": {
+      "code": "csb",
+      "name": "Kashubian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "szl": {
+      "code": "szl",
+      "name": "Silesian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "se": {
+      "code": "se",
+      "name": "Northern Sami",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "smj": {
+      "code": "smj",
+      "name": "Lule Sami",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sma": {
+      "code": "sma",
+      "name": "Southern Sami",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "smn": {
+      "code": "smn",
+      "name": "Inari Sami",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sms": {
+      "code": "sms",
+      "name": "Skolt Sami",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "krl": {
+      "code": "krl",
+      "name": "Karelian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "vep": {
+      "code": "vep",
+      "name": "Veps",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "vot": {
+      "code": "vot",
+      "name": "Votic",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "liv": {
+      "code": "liv",
+      "name": "Livonian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "la": {
+      "code": "la",
+      "name": "Latin",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "eo": {
+      "code": "eo",
+      "name": "Esperanto",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ia": {
+      "code": "ia",
+      "name": "Interlingua",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ie": {
+      "code": "ie",
+      "name": "Interlingue",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "io": {
+      "code": "io",
+      "name": "Ido",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "vo": {
+      "code": "vo",
+      "name": "Volapuk",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ru": {
+      "code": "ru",
+      "name": "Russian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "uk": {
+      "code": "uk",
+      "name": "Ukrainian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "be": {
+      "code": "be",
+      "name": "Belarusian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bg": {
+      "code": "bg",
+      "name": "Bulgarian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sr": {
+      "code": "sr",
+      "name": "Serbian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mk": {
+      "code": "mk",
+      "name": "Macedonian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "rue": {
+      "code": "rue",
+      "name": "Rusyn",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "cu": {
+      "code": "cu",
+      "name": "Church Slavic",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "el": {
+      "code": "el",
+      "name": "Greek",
+      "script": "Greek",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hy": {
+      "code": "hy",
+      "name": "Armenian",
+      "script": "Armenian",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ka": {
+      "code": "ka",
+      "name": "Georgian",
+      "script": "Georgian",
+      "rtl": false,
+      "spaceless": false
+    },
+    "xmf": {
+      "code": "xmf",
+      "name": "Mingrelian",
+      "script": "Georgian",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lzz": {
+      "code": "lzz",
+      "name": "Laz",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ab": {
+      "code": "ab",
+      "name": "Abkhazian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "os": {
+      "code": "os",
+      "name": "Ossetic",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ce": {
+      "code": "ce",
+      "name": "Chechen",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "inh": {
+      "code": "inh",
+      "name": "Ingush",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "av": {
+      "code": "av",
+      "name": "Avaric",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lez": {
+      "code": "lez",
+      "name": "Lezghian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kbd": {
+      "code": "kbd",
+      "name": "Kabardian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ady": {
+      "code": "ady",
+      "name": "Adyghe",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "krc": {
+      "code": "krc",
+      "name": "Karachay-Balkar",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kum": {
+      "code": "kum",
+      "name": "Kumyk",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nog": {
+      "code": "nog",
+      "name": "Nogai",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "dar": {
+      "code": "dar",
+      "name": "Dargwa",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lbe": {
+      "code": "lbe",
+      "name": "Lak",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tab": {
+      "code": "tab",
+      "name": "Tabassaran",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tr": {
+      "code": "tr",
+      "name": "Turkish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "az": {
+      "code": "az",
+      "name": "Azerbaijani",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "azb": {
+      "code": "azb",
+      "name": "South Azerbaijani",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "tk": {
+      "code": "tk",
+      "name": "Turkmen",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "uz": {
+      "code": "uz",
+      "name": "Uzbek",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kk": {
+      "code": "kk",
+      "name": "Kazakh",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ky": {
+      "code": "ky",
+      "name": "Kyrgyz",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tt": {
+      "code": "tt",
+      "name": "Tatar",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ba": {
+      "code": "ba",
+      "name": "Bashkir",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "cv": {
+      "code": "cv",
+      "name": "Chuvash",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sah": {
+      "code": "sah",
+      "name": "Yakut",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tyv": {
+      "code": "tyv",
+      "name": "Tuvinian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "alt": {
+      "code": "alt",
+      "name": "Southern Altai",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kjh": {
+      "code": "kjh",
+      "name": "Khakas",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kaa": {
+      "code": "kaa",
+      "name": "Kara-Kalpak",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "crh": {
+      "code": "crh",
+      "name": "Crimean Tatar",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gag": {
+      "code": "gag",
+      "name": "Gagauz",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ug": {
+      "code": "ug",
+      "name": "Uyghur",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "tg": {
+      "code": "tg",
+      "name": "Tajik",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mn": {
+      "code": "mn",
+      "name": "Mongolian",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bua": {
+      "code": "bua",
+      "name": "Buriat",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "xal": {
+      "code": "xal",
+      "name": "Kalmyk",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kv": {
+      "code": "kv",
+      "name": "Komi",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "koi": {
+      "code": "koi",
+      "name": "Komi-Permyak",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "udm": {
+      "code": "udm",
+      "name": "Udmurt",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mhr": {
+      "code": "mhr",
+      "name": "Eastern Mari",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mrj": {
+      "code": "mrj",
+      "name": "Western Mari",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "myv": {
+      "code": "myv",
+      "name": "Erzya",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mdf": {
+      "code": "mdf",
+      "name": "Moksha",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "yrk": {
+      "code": "yrk",
+      "name": "Nenets",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kca": {
+      "code": "kca",
+      "name": "Khanty",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mns": {
+      "code": "mns",
+      "name": "Mansi",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ckt": {
+      "code": "ckt",
+      "name": "Chukchi",
+      "script": "Cyrillic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ar": {
+      "code": "ar",
+      "name": "Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "fa": {
+      "code": "fa",
+      "name": "Persian",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "ps": {
+      "code": "ps",
+      "name": "Pashto",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "he": {
+      "code": "he",
+      "name": "Hebrew",
+      "script": "Hebrew",
+      "rtl": true,
+      "spaceless": false
+    },
+    "yi": {
+      "code": "yi",
+      "name": "Yiddish",
+      "script": "Hebrew",
+      "rtl": true,
+      "spaceless": false
+    },
+    "lad": {
+      "code": "lad",
+      "name": "Ladino",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ku": {
+      "code": "ku",
+      "name": "Kurdish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ckb": {
+      "code": "ckb",
+      "name": "Central Kurdish",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "kmr": {
+      "code": "kmr",
+      "name": "Northern Kurdish",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sdh": {
+      "code": "sdh",
+      "name": "Southern Kurdish",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "zza": {
+      "code": "zza",
+      "name": "Zaza",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "glk": {
+      "code": "glk",
+      "name": "Gilaki",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "mzn": {
+      "code": "mzn",
+      "name": "Mazanderani",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "lrc": {
+      "code": "lrc",
+      "name": "Northern Luri",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "syr": {
+      "code": "syr",
+      "name": "Syriac",
+      "script": "Syriac",
+      "rtl": true,
+      "spaceless": false
+    },
+    "arc": {
+      "code": "arc",
+      "name": "Aramaic",
+      "script": "Syriac",
+      "rtl": true,
+      "spaceless": false
+    },
+    "aii": {
+      "code": "aii",
+      "name": "Assyrian Neo-Aramaic",
+      "script": "Syriac",
+      "rtl": true,
+      "spaceless": false
+    },
+    "cop": {
+      "code": "cop",
+      "name": "Coptic",
+      "script": "Coptic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ber": {
+      "code": "ber",
+      "name": "Berber",
+      "script": "Tifinagh",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tzm": {
+      "code": "tzm",
+      "name": "Central Atlas Tamazight",
+      "script": "Tifinagh",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kab": {
+      "code": "kab",
+      "name": "Kabyle",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "shi": {
+      "code": "shi",
+      "name": "Tachelhit",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "rif": {
+      "code": "rif",
+      "name": "Tarifit",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "arz": {
+      "code": "arz",
+      "name": "Egyptian Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "ary": {
+      "code": "ary",
+      "name": "Moroccan Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "apc": {
+      "code": "apc",
+      "name": "Levantine Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "afb": {
+      "code": "afb",
+      "name": "Gulf Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "acm": {
+      "code": "acm",
+      "name": "Mesopotamian Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "aeb": {
+      "code": "aeb",
+      "name": "Tunisian Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "arq": {
+      "code": "arq",
+      "name": "Algerian Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "ars": {
+      "code": "ars",
+      "name": "Najdi Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "apd": {
+      "code": "apd",
+      "name": "Sudanese Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "acw": {
+      "code": "acw",
+      "name": "Hijazi Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "zh": {
+      "code": "zh",
+      "name": "Chinese",
+      "script": "Han",
+      "rtl": false,
+      "spaceless": true
+    },
+    "yue": {
+      "code": "yue",
+      "name": "Cantonese",
+      "script": "Han",
+      "rtl": false,
+      "spaceless": true
+    },
+    "wuu": {
+      "code": "wuu",
+      "name": "Wu Chinese",
+      "script": "Han",
+      "rtl": false,
+      "spaceless": true
+    },
+    "nan": {
+      "code": "nan",
+      "name": "Min Nan Chinese",
+      "script": "Han",
+      "rtl": false,
+      "spaceless": true
+    },
+    "hak": {
+      "code": "hak",
+      "name": "Hakka Chinese",
+      "script": "Han",
+      "rtl": false,
+      "spaceless": true
+    },
+    "gan": {
+      "code": "gan",
+      "name": "Gan Chinese",
+      "script": "Han",
+      "rtl": false,
+      "spaceless": true
+    },
+    "hsn": {
+      "code": "hsn",
+      "name": "Xiang Chinese",
+      "script": "Han",
+      "rtl": false,
+      "spaceless": true
+    },
+    "cdo": {
+      "code": "cdo",
+      "name": "Min Dong Chinese",
+      "script": "Han",
+      "rtl": false,
+      "spaceless": true
+    },
+    "lzh": {
+      "code": "lzh",
+      "name": "Literary Chinese",
+      "script": "Han",
+      "rtl": false,
+      "spaceless": true
+    },
+    "ja": {
+      "code": "ja",
+      "name": "Japanese",
+      "script": "Kana",
+      "rtl": false,
+      "spaceless": true
+    },
+    "ryu": {
+      "code": "ryu",
+      "name": "Okinawan",
+      "script": "Kana",
+      "rtl": false,
+      "spaceless": true
+    },
+    "ain": {
+      "code": "ain",
+      "name": "Ainu",
+      "script": "Kana",
+      "rtl": false,
+      "spaceless": true
+    },
+    "ko": {
+      "code": "ko",
+      "name": "Korean",
+      "script": "Hangul",
+      "rtl": false,
+      "spaceless": false
+    },
+    "jje": {
+      "code": "jje",
+      "name": "Jeju",
+      "script": "Hangul",
+      "rtl": false,
+      "spaceless": false
+    },
+    "vi": {
+      "code": "vi",
+      "name": "Vietnamese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "th": {
+      "code": "th",
+      "name": "Thai",
+      "script": "Thai",
+      "rtl": false,
+      "spaceless": true
+    },
+    "lo": {
+      "code": "lo",
+      "name": "Lao",
+      "script": "Lao",
+      "rtl": false,
+      "spaceless": true
+    },
+    "my": {
+      "code": "my",
+      "name": "Burmese",
+      "script": "Myanmar",
+      "rtl": false,
+      "spaceless": true
+    },
+    "km": {
+      "code": "km",
+      "name": "Khmer",
+      "script": "Khmer",
+      "rtl": false,
+      "spaceless": true
+    },
+    "shn": {
+      "code": "shn",
+      "name": "Shan",
+      "script": "Myanmar",
+      "rtl": false,
+      "spaceless": true
+    },
+    "mnw": {
+      "code": "mnw",
+      "name": "Mon",
+      "script": "Myanmar",
+      "rtl": false,
+      "spaceless": true
+    },
+    "ksw": {
+      "code": "ksw",
+      "name": "S'gaw Karen",
+      "script": "Myanmar",
+      "rtl": false,
+      "spaceless": true
+    },
+    "kac": {
+      "code": "kac",
+      "name": "Kachin",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "cnh": {
+      "code": "cnh",
+      "name": "Hakha Chin",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hmn": {
+      "code": "hmn",
+      "name": "Hmong",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ium": {
+      "code": "ium",
+      "name": "Iu Mien",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "za": {
+      "code": "za",
+      "name": "Zhuang",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nod": {
+      "code": "nod",
+      "name": "Northern Thai",
+      "script": "Thai",
+      "rtl": false,
+      "spaceless": true
+    },
+    "tts": {
+      "code": "tts",
+      "name": "Northeastern Thai",
+      "script": "Thai",
+      "rtl": false,
+      "spaceless": true
+    },
+    "sou": {
+      "code": "sou",
+      "name": "Southern Thai",
+      "script": "Thai",
+      "rtl": false,
+      "spaceless": true
+    },
+    "id": {
+      "code": "id",
+      "name": "Indonesian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ms": {
+      "code": "ms",
+      "name": "Malay",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "jv": {
+      "code": "jv",
+      "name": "Javanese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "su": {
+      "code": "su",
+      "name": "Sundanese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mad": {
+      "code": "mad",
+      "name": "Madurese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "min": {
+      "code": "min",
+      "name": "Minangkabau",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ban": {
+      "code": "ban",
+      "name": "Balinese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bug": {
+      "code": "bug",
+      "name": "Buginese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ace": {
+      "code": "ace",
+      "name": "Achinese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bbc": {
+      "code": "bbc",
+      "name": "Batak Toba",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bjn": {
+      "code": "bjn",
+      "name": "Banjar",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mak": {
+      "code": "mak",
+      "name": "Makasar",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gor": {
+      "code": "gor",
+      "name": "Gorontalo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sas": {
+      "code": "sas",
+      "name": "Sasak",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tet": {
+      "code": "tet",
+      "name": "Tetum",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tl": {
+      "code": "tl",
+      "name": "Tagalog",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fil": {
+      "code": "fil",
+      "name": "Filipino",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ceb": {
+      "code": "ceb",
+      "name": "Cebuano",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ilo": {
+      "code": "ilo",
+      "name": "Iloko",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hil": {
+      "code": "hil",
+      "name": "Hiligaynon",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "war": {
+      "code": "war",
+      "name": "Waray",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bik": {
+      "code": "bik",
+      "name": "Bikol",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pam": {
+      "code": "pam",
+      "name": "Pampanga",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pag": {
+      "code": "pag",
+      "name": "Pangasinan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mrw": {
+      "code": "mrw",
+      "name": "Maranao",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mdh": {
+      "code": "mdh",
+      "name": "Maguindanaon",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tsg": {
+      "code": "tsg",
+      "name": "Tausug",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "iba": {
+      "code": "iba",
+      "name": "Iban",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "dtp": {
+      "code": "dtp",
+      "name": "Kadazan Dusun",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ch": {
+      "code": "ch",
+      "name": "Chamorro",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sw": {
+      "code": "sw",
+      "name": "Swahili",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "am": {
+      "code": "am",
+      "name": "Amharic",
+      "script": "Ethiopic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ti": {
+      "code": "ti",
+      "name": "Tigrinya",
+      "script": "Ethiopic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "om": {
+      "code": "om",
+      "name": "Oromo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "so": {
+      "code": "so",
+      "name": "Somali",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "aa": {
+      "code": "aa",
+      "name": "Afar",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sid": {
+      "code": "sid",
+      "name": "Sidamo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "wal": {
+      "code": "wal",
+      "name": "Wolaytta",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gez": {
+      "code": "gez",
+      "name": "Geez",
+      "script": "Ethiopic",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ha": {
+      "code": "ha",
+      "name": "Hausa",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "yo": {
+      "code": "yo",
+      "name": "Yoruba",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ig": {
+      "code": "ig",
+      "name": "Igbo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ff": {
+      "code": "ff",
+      "name": "Fulah",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fuv": {
+      "code": "fuv",
+      "name": "Nigerian Fulfulde",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "wo": {
+      "code": "wo",
+      "name": "Wolof",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bm": {
+      "code": "bm",
+      "name": "Bambara",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "dyu": {
+      "code": "dyu",
+      "name": "Dyula",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "man": {
+      "code": "man",
+      "name": "Mandingo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nqo": {
+      "code": "nqo",
+      "name": "NKo",
+      "script": "NKo",
+      "rtl": true,
+      "spaceless": false
+    },
+    "snk": {
+      "code": "snk",
+      "name": "Soninke",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sus": {
+      "code": "sus",
+      "name": "Susu",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "men": {
+      "code": "men",
+      "name": "Mende",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tem": {
+      "code": "tem",
+      "name": "Timne",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kri": {
+      "code": "kri",
+      "name": "Krio",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ak": {
+      "code": "ak",
+      "name": "Akan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tw": {
+      "code": "tw",
+      "name": "Twi",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fat": {
+      "code": "fat",
+      "name": "Fanti",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ee": {
+      "code": "ee",
+      "name": "Ewe",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fon": {
+      "code": "fon",
+      "name": "Fon",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gaa": {
+      "code": "gaa",
+      "name": "Ga",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "dag": {
+      "code": "dag",
+      "name": "Dagbani",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mos": {
+      "code": "mos",
+      "name": "Mossi",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kcg": {
+      "code": "kcg",
+      "name": "Tyap",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tiv": {
+      "code": "tiv",
+      "name": "Tiv",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ibb": {
+      "code": "ibb",
+      "name": "Ibibio",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "efi": {
+      "code": "efi",
+      "name": "Efik",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bin": {
+      "code": "bin",
+      "name": "Bini",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kr": {
+      "code": "kr",
+      "name": "Kanuri",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pcm": {
+      "code": "pcm",
+      "name": "Nigerian Pidgin",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ln": {
+      "code": "ln",
+      "name": "Lingala",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kg": {
+      "code": "kg",
+      "name": "Kongo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lua": {
+      "code": "lua",
+      "name": "Luba-Lulua",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lu": {
+      "code": "lu",
+      "name": "Luba-Katanga",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "rw": {
+      "code": "rw",
+      "name": "Kinyarwanda",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "rn": {
+      "code": "rn",
+      "name": "Rundi",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lg": {
+      "code": "lg",
+      "name": "Ganda",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nyn": {
+      "code": "nyn",
+      "name": "Nyankole",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "cgg": {
+      "code": "cgg",
+      "name": "Chiga",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "teo": {
+      "code": "teo",
+      "name": "Teso",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ach": {
+      "code": "ach",
+      "name": "Acoli",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "luo": {
+      "code": "luo",
+      "name": "Luo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ki": {
+      "code": "ki",
+      "name": "Kikuyu",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kam": {
+      "code": "kam",
+      "name": "Kamba",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mer": {
+      "code": "mer",
+      "name": "Meru",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kln": {
+      "code": "kln",
+      "name": "Kalenjin",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mas": {
+      "code": "mas",
+      "name": "Masai",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "luy": {
+      "code": "luy",
+      "name": "Luyia",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ny": {
+      "code": "ny",
+      "name": "Nyanja",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tum": {
+      "code": "tum",
+      "name": "Tumbuka",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bem": {
+      "code": "bem",
+      "name": "Bemba",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "loz": {
+      "code": "loz",
+      "name": "Lozi",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "toi": {
+      "code": "toi",
+      "name": "Tonga (Zambia)",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sn": {
+      "code": "sn",
+      "name": "Shona",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nd": {
+      "code": "nd",
+      "name": "North Ndebele",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nr": {
+      "code": "nr",
+      "name": "South Ndebele",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "zu": {
+      "code": "zu",
+      "name": "Zulu",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "xh": {
+      "code": "xh",
+      "name": "Xhosa",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ss": {
+      "code": "ss",
+      "name": "Swati",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "st": {
+      "code": "st",
+      "name": "Southern Sotho",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tn": {
+      "code": "tn",
+      "name": "Tswana",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nso": {
+      "code": "nso",
+      "name": "Northern Sotho",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ts": {
+      "code": "ts",
+      "name": "Tsonga",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ve": {
+      "code": "ve",
+      "name": "Venda",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "af": {
+      "code": "af",
+      "name": "Afrikaans",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "hz": {
+      "code": "hz",
+      "name": "Herero",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ng": {
+      "code": "ng",
+      "name": "Ndonga",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kj": {
+      "code": "kj",
+      "name": "Kuanyama",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "naq": {
+      "code": "naq",
+      "name": "Nama",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "umb": {
+      "code": "umb",
+      "name": "Umbundu",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kmb": {
+      "code": "kmb",
+      "name": "Kimbundu",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "vmw": {
+      "code": "vmw",
+      "name": "Makhuwa",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sg": {
+      "code": "sg",
+      "name": "Sango",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ewo": {
+      "code": "ewo",
+      "name": "Ewondo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "dua": {
+      "code": "dua",
+      "name": "Duala",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bas": {
+      "code": "bas",
+      "name": "Basa",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bum": {
+      "code": "bum",
+      "name": "Bulu",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mg": {
+      "code": "mg",
+      "name": "Malagasy",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mfe": {
+      "code": "mfe",
+      "name": "Morisyen",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "crs": {
+      "code": "crs",
+      "name": "Seselwa Creole French",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "din": {
+      "code": "din",
+      "name": "Dinka",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nus": {
+      "code": "nus",
+      "name": "Nuer",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kbl": {
+      "code": "kbl",
+      "name": "Kanembu",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "shu": {
+      "code": "shu",
+      "name": "Chadian Arabic",
+      "script": "Arabic",
+      "rtl": true,
+      "spaceless": false
+    },
+    "qu": {
+      "code": "qu",
+      "name": "Quechua",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ay": {
+      "code": "ay",
+      "name": "Aymara",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gn": {
+      "code": "gn",
+      "name": "Guarani",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nah": {
+      "code": "nah",
+      "name": "Nahuatl",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "yua": {
+      "code": "yua",
+      "name": "Yucatec Maya",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "quc": {
+      "code": "quc",
+      "name": "Kiche",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mam": {
+      "code": "mam",
+      "name": "Mam",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kek": {
+      "code": "kek",
+      "name": "Qeqchi",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "zap": {
+      "code": "zap",
+      "name": "Zapotec",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mix": {
+      "code": "mix",
+      "name": "Mixtec",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "oto": {
+      "code": "oto",
+      "name": "Otomi",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "arn": {
+      "code": "arn",
+      "name": "Mapuche",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ht": {
+      "code": "ht",
+      "name": "Haitian Creole",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pap": {
+      "code": "pap",
+      "name": "Papiamento",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "jam": {
+      "code": "jam",
+      "name": "Jamaican Patois",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "srn": {
+      "code": "srn",
+      "name": "Sranan Tongo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gcr": {
+      "code": "gcr",
+      "name": "Guianese Creole",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "chr": {
+      "code": "chr",
+      "name": "Cherokee",
+      "script": "Cherokee",
+      "rtl": false,
+      "spaceless": false
+    },
+    "nv": {
+      "code": "nv",
+      "name": "Navajo",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "oj": {
+      "code": "oj",
+      "name": "Ojibwa",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "cr": {
+      "code": "cr",
+      "name": "Cree",
+      "script": "Canadian_Aboriginal",
+      "rtl": false,
+      "spaceless": false
+    },
+    "iu": {
+      "code": "iu",
+      "name": "Inuktitut",
+      "script": "Canadian_Aboriginal",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kl": {
+      "code": "kl",
+      "name": "Kalaallisut",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ik": {
+      "code": "ik",
+      "name": "Inupiaq",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "dak": {
+      "code": "dak",
+      "name": "Dakota",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "lkt": {
+      "code": "lkt",
+      "name": "Lakota",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "cho": {
+      "code": "cho",
+      "name": "Choctaw",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mus": {
+      "code": "mus",
+      "name": "Muscogee",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "moh": {
+      "code": "moh",
+      "name": "Mohawk",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "haw": {
+      "code": "haw",
+      "name": "Hawaiian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mi": {
+      "code": "mi",
+      "name": "Maori",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "sm": {
+      "code": "sm",
+      "name": "Samoan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "to": {
+      "code": "to",
+      "name": "Tongan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "fj": {
+      "code": "fj",
+      "name": "Fijian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ty": {
+      "code": "ty",
+      "name": "Tahitian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "rar": {
+      "code": "rar",
+      "name": "Rarotongan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "niu": {
+      "code": "niu",
+      "name": "Niuean",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "mh": {
+      "code": "mh",
+      "name": "Marshallese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "gil": {
+      "code": "gil",
+      "name": "Gilbertese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tvl": {
+      "code": "tvl",
+      "name": "Tuvaluan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "na": {
+      "code": "na",
+      "name": "Nauru",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pau": {
+      "code": "pau",
+      "name": "Palauan",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "chk": {
+      "code": "chk",
+      "name": "Chuukese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pon": {
+      "code": "pon",
+      "name": "Pohnpeian",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "kos": {
+      "code": "kos",
+      "name": "Kosraean",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "yap": {
+      "code": "yap",
+      "name": "Yapese",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "tpi": {
+      "code": "tpi",
+      "name": "Tok Pisin",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "bi": {
+      "code": "bi",
+      "name": "Bislama",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pis": {
+      "code": "pis",
+      "name": "Pijin",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "ho": {
+      "code": "ho",
+      "name": "Hiri Motu",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "wbp": {
+      "code": "wbp",
+      "name": "Warlpiri",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "pjt": {
+      "code": "pjt",
+      "name": "Pitjantjatjara",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    },
+    "rop": {
+      "code": "rop",
+      "name": "Kriol",
+      "script": "Latin",
+      "rtl": false,
+      "spaceless": false
+    }
+  }
+}

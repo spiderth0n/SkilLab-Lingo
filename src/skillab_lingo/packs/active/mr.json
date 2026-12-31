@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "code": "mr",
+  "name": "Marathi",
+  "script": "Devanagari",
+  "unicode_spans": [
+    [
+      2304,
+      2431
+    ],
+    [
+      43250,
+      43263
+    ]
+  ],
+  "confirmation": "हे वापरले जाईल:",
+  "status": "active",
+  "source": "pack_builder (qwen2.5:1.5b, unicodedata)",
+  "created_at": "2026-12-31T12:39:06+0530",
+  "updated_at": "2026-12-31T12:40:18+0530",
+  "normalization": {
+    "unicode_form": "NFC",
+    "rtl": false,
+    "spaceless": false,
+    "strip_combining_marks": false,
+    "strip_nukta": true,
+    "strip_diacritics": false
+  },
+  "detection_markers": [
+    "आहे",
+    "माझ्या",
+    "साठी",
+    "लिहा",
+    "करा",
+    "आभार"
+  ],
+  "verb_endings": [
+    "णे",
+    "हा",
+    "रा"
+  ],
+  "polite": [
+    "नमस्कार",
+    "कृपया",
+    "धन्यवाद"
+  ],
+  "negation": [
+    "नाही",
+    "नको"
+  ],
+  "function": [
+    "माझ्या",
+    "हा",
+    "ही",
+    "हे",
+    "साठी",
+    "एक",
+    "आणि"
+  ],
+  "others": [
+    "करू"
+  ],
+  "concepts": {
+    "email": [
+      "ईमेल"
+    ],
+    "write": [
+      "लिहा",
+      "लिहिणे"
+    ],
+    "report": [
+      "अहवाल",
+      "रिपोर्ट"
+    ],
+    "translate": [
+      "भाषांतर"
+    ],
+    "customer": [
+      "ग्राहक",
+      "ग्राहकासाठी"
+    ],
+    "summary": [
+      "सारांश"
+    ],
+    "letter": [
+      "पत्र"
+    ],
+    "contract": [
+      "करार"
+    ],
+    "help": [
+      "मदत"
+    ],
+    "check": [
+      "तपासा"
+    ]
+  },
+  "transliteration": {},
+  "examples": {
+    "in_context": {
+      "request": "नमस्कार, कृपया, माझ्या नवीन मित्रासाठी हे पत्र लिहा. धन्यवाद!",
+      "left_out": [
+        "नमस्कार",
+        "कृपया",
+        "धन्यवाद"
+      ],
+      "trimmed": "माझ्या नवीन मित्रासाठी हे पत्र लिहा.",
+      "keywords": [
+        "नवीन",
+        "मित्रासाठी",
+        "पत्र",
+        "लिहा"
+      ],
+      "english_leak_words": [
+        "write",
+        "customer",
+        "client",
+        "report",
+        "translate",
+        "please",
+        "thank"
+      ]
+    },
+    "eval_case": {
+      "request": "नमस्कार, कृपया, माझ्या नवीन ग्राहकासाठी एक ईमेल लिहा. धन्यवाद!",
+      "left_out": [
+        "नमस्कार",
+        "कृपया",
+        "धन्यवाद"
+      ],
+      "trimmed": "माझ्या नवीन ग्राहकासाठी एक ईमेल लिहा.",
+      "keywords": [
+        "ग्राहकासाठी",
+        "ईमेल",
+        "लिहा"
+      ],
+      "english_leak_words": [
+        "write",
+        "customer",
+        "client",
+        "report",
+        "translate",
+        "please",
+        "thank"
+      ]
+    }
+  },
+  "qg": {
+    "model": "qwen2.5:1.5b",
+    "temperature": 0.0,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "alone_scores": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "chained_scores": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "passed": true,
+    "failures": {},
+    "checked_at": "2026-12-31T12:40:18+0530"
+  }
+}

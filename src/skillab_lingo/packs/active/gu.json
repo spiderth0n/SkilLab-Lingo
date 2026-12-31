@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "code": "gu",
+  "name": "Gujarati",
+  "script": "Gujarati",
+  "unicode_spans": [
+    [
+      2689,
+      2787
+    ],
+    [
+      2809,
+      2815
+    ]
+  ],
+  "confirmation": "હું આનો ઉપયોગ કરીશ:",
+  "status": "active",
+  "source": "pack_builder (qwen2.5:1.5b, unicodedata)",
+  "created_at": "2026-12-31T12:37:30+0530",
+  "updated_at": "2026-12-31T12:39:06+0530",
+  "normalization": {
+    "unicode_form": "NFC",
+    "rtl": false,
+    "spaceless": false,
+    "strip_combining_marks": false,
+    "strip_nukta": true,
+    "strip_diacritics": false
+  },
+  "detection_markers": [
+    "કૃપા",
+    "માટે",
+    "આભાર",
+    "લખો",
+    "અનુવાદ",
+    "ગ્રાહક"
+  ],
+  "verb_endings": [
+    "વું",
+    "વો",
+    "ો"
+  ],
+  "polite": [
+    "નમસ્તે",
+    "કૃપા કરીને",
+    "આભાર"
+  ],
+  "negation": [
+    "ના",
+    "નહીં"
+  ],
+  "function": [
+    "મારા",
+    "આ",
+    "માટે",
+    "એક",
+    "અને",
+    "માં"
+  ],
+  "others": [
+    "શકો"
+  ],
+  "concepts": {
+    "email": [
+      "ઈમેલ"
+    ],
+    "write": [
+      "લખો",
+      "લખવું"
+    ],
+    "report": [
+      "અહેવાલ",
+      "રિપોર્ટ"
+    ],
+    "translate": [
+      "અનુવાદ"
+    ],
+    "customer": [
+      "ગ્રાહક"
+    ],
+    "summary": [
+      "સારાંશ"
+    ],
+    "letter": [
+      "પત્ર"
+    ],
+    "contract": [
+      "કરાર"
+    ],
+    "help": [
+      "મદદ"
+    ],
+    "check": [
+      "તપાસો"
+    ]
+  },
+  "transliteration": {},
+  "examples": {
+    "in_context": {
+      "request": "નમસ્તે, કૃપા કરીને, મારા નવા મિત્ર માટે આ પત્ર લખો. આભાર!",
+      "left_out": [
+        "નમસ્તે",
+        "કૃપા કરીને",
+        "આભાર"
+      ],
+      "trimmed": "મારા નવા મિત્ર માટે આ પત્ર લખો.",
+      "keywords": [
+        "નવા",
+        "મિત્ર",
+        "પત્ર",
+        "લખો"
+      ],
+      "english_leak_words": [
+        "write",
+        "customer",
+        "client",
+        "report",
+        "translate",
+        "please",
+        "thank"
+      ]
+    },
+    "eval_case": {
+      "request": "નમસ્તે, કૃપા કરીને, મારા નવા ગ્રાહક માટે એક ઈમેલ લખો. આભાર!",
+      "left_out": [
+        "નમસ્તે",
+        "કૃપા કરીને",
+        "આભાર"
+      ],
+      "trimmed": "મારા નવા ગ્રાહક માટે એક ઈમેલ લખો.",
+      "keywords": [
+        "ગ્રાહક",
+        "ઈમેલ",
+        "લખો"
+      ],
+      "english_leak_words": [
+        "write",
+        "customer",
+        "client",
+        "report",
+        "translate",
+        "please",
+        "thank"
+      ]
+    }
+  },
+  "qg": {
+    "model": "qwen2.5:1.5b",
+    "temperature": 0.0,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "alone_scores": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "chained_scores": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "passed": true,
+    "failures": {},
+    "checked_at": "2026-12-31T12:39:06+0530"
+  }
+}

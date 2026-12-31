@@ -108,25 +108,82 @@ def load_config() -> dict[str, Any]:
     return cfg
 
 
+
+@lru_cache(maxsize=1)
+def active_packs() -> dict[str, dict[str, Any]]:
+    """Load dynamically built, 100%-QG-passing active packs from bundled dir and state dir."""
+    out: dict[str, dict[str, Any]] = {}
+    here = Path(__file__).resolve().parent / "packs" / "active"
+    env = os.environ.get("SKILLAB_LINGO_PACKS_DIR")
+    user_dir = (Path(env).expanduser() if env else Path.home() / ".skillab" / "lingo-packs") / "active"
+    for folder in (here, user_dir):
+        if not folder.is_dir():
+            continue
+        for p in sorted(folder.glob("*.json")):
+            try:
+                data = json.loads(p.read_text(encoding="utf-8"))
+                if isinstance(data, dict) and data.get("status") == "active" and (data.get("qg") or {}).get("passed") and data.get("code"):
+                    out[str(data["code"])] = data
+            except (OSError, ValueError):
+                continue
+    return out
+
+
+def reload_packs() -> None:
+    """Clear pack and lexicon caches after a pack is activated or quarantined."""
+    active_packs.cache_clear()
+    lexicon.cache_clear()
+    _index.cache_clear()
+    _vocab.cache_clear()
+
+
+def supported_codes() -> tuple[str, ...]:
+    """Built-in supported codes plus any dynamically activated 100%-QG language packs."""
+    return tuple(dict.fromkeys([*SUPPORTED, *active_packs().keys()]))
+
+
 def language_code(value: str | None) -> str | None:
-    """Polyglot's codes and names, plus hi-Latn or Hinglish."""
-    if (value or "").strip().lower() in ("hi-latn", "hinglish"):
+    """Polyglot's codes and names, plus hi-Latn/Hinglish and active dynamic packs."""
+    low = (value or "").strip().lower()
+    if low in ("hi-latn", "hinglish"):
         return HINGLISH
+    for code, pdata in active_packs().items():
+        if low in (code.lower(), str(pdata.get("name", "")).lower()):
+            return code
     return pg.language_code(value)
 
 
 def language_name(code: str) -> str:
-    return EXTRA[code][0] if code in EXTRA else pg.language_name(code)
+    if code in EXTRA:
+        return EXTRA[code][0]
+    if code in active_packs():
+        return str(active_packs()[code].get("name", code))
+    return pg.language_name(code)
 
 
 def confirmation(code: str, prompt: str) -> str:
-    return f"{EXTRA[code][2]} {prompt}" if code in EXTRA else pg.confirmation(code, prompt)
+    if code in EXTRA:
+        return f"{EXTRA[code][2]} {prompt}"
+    if code in active_packs() and active_packs()[code].get("confirmation"):
+        return f"{active_packs()[code]['confirmation']} {prompt}"
+    return pg.confirmation(code, prompt)
 
 
 @lru_cache(maxsize=1)
 def lexicon() -> dict[str, dict[str, Any]]:
     here = Path(__file__).resolve().parent
-    return json.loads((here / "lexicon.json").read_text(encoding="utf-8"))["languages"]
+    langs = dict(json.loads((here / "lexicon.json").read_text(encoding="utf-8"))["languages"])
+    for code, pdata in active_packs().items():
+        if code not in langs:
+            langs[code] = {
+                "concepts": pdata.get("concepts", {}),
+                "polite": pdata.get("polite", []),
+                "negation": pdata.get("negation", []),
+                "function": pdata.get("function", []),
+                "others": pdata.get("others", []),
+                "markers": pdata.get("detection_markers", []),
+            }
+    return langs
 
 
 def _norm(word: str) -> str:
@@ -150,16 +207,37 @@ def arabic_despite_letters(text: str) -> bool:
     Text with those two letters but no letter or word that only Persian or Urdu uses, and with Arabic words, is Arabic."""
     if PERSIAN_URDU.search(text):
         return False
-    words = set(re.findall(r"[\w]+", text))
+    words = set(re.findall(r"[^\s,.!?।\"'()]+", unicodedata.normalize("NFC", text)))
     if words & PERSIAN_URDU_WORDS:
         return False
     return bool(words & ARABIC_WORDS) or any(w.startswith("ال") for w in words)
+
+
+MARATHI_LETTER = re.compile("\u0933")
+MARATHI_WORDS = {"आहे", "आहेत", "माझ्या", "माझा", "माझी", "तुमच्या", "तुमचा", "तुमची", "लिहा", "करा", "पाठवा", "तपासा",
+                 "आभार", "तुम्ही", "आम्ही", "नाही", "नाहीत", "होते", "होता", "होती", "कसे", "कसा", "कशी", "माहिती", "नवीन"}
+MARATHI_SUFFIXES = ("साठी", "मध्ये", "बद्दल", "पर्यंत", "कडून")
+HINDI_WORDS = {"है", "हैं", "मुझे", "मेरा", "मेरी", "मेरे", "करें", "लिखें", "हूँ", "था", "थी", "थे", "नहीं", "लिए", "आपका", "बताएं", "दीजिए"}
+
+
+def marathi_in_devanagari(text: str) -> bool:
+    """Distinguish Marathi from Hindi in Devanagari using ळ and Marathi-exclusive markers/postpositions."""
+    if MARATHI_LETTER.search(text):
+        return True
+    words = set(re.findall(r"[^\s,.!?।\"'()]+", unicodedata.normalize("NFC", text)))
+    if words & HINDI_WORDS:
+        return False
+    mr_hits = len(words & MARATHI_WORDS)
+    suf_hits = sum(1 for w in words if len(w) > 4 and w.endswith(MARATHI_SUFFIXES))
+    return mr_hits >= 1 or suf_hits >= 1
 
 
 def detect(text: str) -> dict[str, Any]:
     found = pg.detect(text)
     if found["code"] in ("fa", "ur") and arabic_despite_letters(text):
         return {**found, "code": "ar", "name": "Arabic", "method": "arabic-letters"}
+    if found["code"] == "hi" and marathi_in_devanagari(text):
+        return {**found, "code": "mr", "name": "Marathi", "method": "devanagari-marathi"}
     if found["script"] != "Latin":
         return found
     if translit.romanized_bengali(text):
@@ -192,7 +270,8 @@ def _index(code: str) -> tuple[dict[str, list[str]], dict[str, list[str]]]:
 
 def stem(word: str, code: str) -> list[str]:
     """What stays of a word when an ending is added, in each form it can take. Empty when too little is left to be sure."""
-    s = next((word[: -len(_norm(e))] for e in VERB_END.get(code, ()) if word.endswith(_norm(e))), word)
+    _ends = tuple(VERB_END.get(code, ())) or tuple(active_packs().get(code, {}).get("verb_endings", ()))
+    s = next((word[: -len(_norm(e))] for e in _ends if word.endswith(_norm(e))), word)
     if code == "es" and s == word and len(word) >= 5:
         s = word.rstrip("aeos") if len(word.rstrip("aeos")) >= 4 else word
     out = [s]
@@ -300,7 +379,8 @@ def understand(text: str, language: str | None = None, profile: Any = None, pers
     given = language_code(language)
     found = detect(text)
     if given:
-        found = {"code": given, "name": language_name(given), "script": (EXTRA.get(given) or pg.LANGUAGES[given])[1], "confidence": 1.0, "method": "given"}
+        _script = EXTRA[given][1] if given in EXTRA else (active_packs()[given].get("script", "Latin") if given in active_packs() else pg.LANGUAGES[given][1])
+        found = {"code": given, "name": language_name(given), "script": _script, "confidence": 1.0, "method": "given"}
     code = found["code"]
     if code in UNSUPPORTED:
         return {"ok": False, "language": found, "original": text, "trimmed": text, "keywords": [], "removed": [], "personal_kept": [], "lookup": [],
@@ -313,13 +393,13 @@ def understand(text: str, language: str | None = None, profile: Any = None, pers
                            "lookup": [], "confirmation": "", "fallback": None, "note": "", "next_options": NEXT}
     if code is None:
         return {**res, "note": "no letters to detect a language from"}
-    if code not in SUPPORTED and not (given and code in lexicon()):
+    if code not in supported_codes() and not (given and code in lexicon()):
         return {**res, "ok": False, "fallback": "polyglot", "note": f"{found['name']} has not passed the Quality Gate for the Language Engine. Polyglot handles it."}
     sk = skimmer.skim(text, profile, personal=personal, drop_repeats=drop_repeats, pack=pack(code) or {"stop": pg._WORDS["en"]})
     words = [{"text": k, "start": s, "end": e} for k, (s, e) in zip(sk["keywords"], sk["spans"], strict=True)]
     res.update(trimmed=sk["skimmed"], keywords=words, removed=sk["removed"], personal_kept=sk["personal_kept"], confirmation=confirmation(code, sk["skimmed"]))
     res["lookup"] = lookup(text, words, code) if code != "en" else []
-    if code not in SUPPORTED:
+    if code not in supported_codes():
         res["note"] = f"{found['name']} has not passed the Quality Gate for the Language Engine. It ran because you named it."
     return res
 

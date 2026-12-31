@@ -20,12 +20,13 @@ Homepage = "https://github.com/spiderth0n/SkilLab-Lingo"
 
 [project.scripts]
 skillab-lingo = "skillab_lingo.cli:main"
+lingo = "skillab_lingo.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-skillab_lingo = ["*.json"]
+skillab_lingo = ["*.json", "packs/active/*.json"]
 
 [tool.ruff]
 line-length = 140
